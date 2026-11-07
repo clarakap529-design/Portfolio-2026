@@ -3,7 +3,6 @@ import { ProjectCard } from "@/components/project-card";
 import { SectionLabel } from "@/components/section-label";
 import { caseStudies, recentWork, site } from "@/content/site";
 import profile from "@/assets/profile.jpg";
-import { cn } from "@/lib/utils";
 
 const navLinks = [
   { label: site.name, href: "#top" },
@@ -19,14 +18,11 @@ export default function Home() {
           aria-label="Main"
           className="mx-auto flex h-[72px] w-full max-w-[1280px] items-center gap-6 px-5 sm:gap-[39px] sm:px-10 lg:px-20"
         >
-          {navLinks.map((link, index) => (
+          {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className={cn(
-                "text-sm leading-[17px] text-black underline-offset-4 hover:underline",
-                index === 0 ? "font-serif font-medium" : "font-semibold",
-              )}
+              className="font-serif text-sm leading-[17px] font-medium text-black underline-offset-4 hover:underline"
             >
               {link.label}
             </a>
