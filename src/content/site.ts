@@ -20,8 +20,8 @@ export type Project = {
   summary: string;
   tags: string[];
   href: string;
-  /** Placeholder panel color, shown until an image is added. */
-  tone: "pale" | "stone";
+  /** Panel background color behind the image. */
+  tone: "pale" | "stone" | "gray";
   /**
    * Optional screenshot in /public, e.g. "/work/security.png". It sits centered near the
    * top of the panel and is cropped by the panel's bottom edge, so a ~3:2 image works best.
@@ -38,21 +38,21 @@ export const recentWork: Project[] = [
     summary: placeholderSummary,
     tags: ["Security", "Platform", "Systems"],
     href: "#",
-    tone: "pale",
+    tone: "gray",
   },
   {
     title: "Reporting Analysis",
     summary: placeholderSummary,
     tags: ["Agentic", "Reporting"],
     href: "#",
-    tone: "stone",
+    tone: "gray",
   },
   {
     title: "Colors & Governance",
     summary: placeholderSummary,
     tags: ["Charting", "Design Library", "Governance"],
     href: "#",
-    tone: "pale",
+    tone: "gray",
     image: "/work/colors-governance.png",
   },
 ];

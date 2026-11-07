@@ -17,7 +17,11 @@ export function ProjectCard({ project, size = "feature" }: ProjectCardProps) {
         aria-label={`View ${project.title}`}
         className={cn(
           "group relative block overflow-hidden rounded-[4px] transition-[filter] hover:brightness-[0.97] focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none",
-          project.tone === "stone" ? "bg-stone-card" : "bg-pale",
+          {
+            pale: "bg-pale",
+            stone: "bg-stone-card",
+            gray: "bg-gray-02",
+          }[project.tone],
           isFeature ? "aspect-[3/2] sm:aspect-[1120/451]" : "aspect-[3/2]",
         )}
       >
