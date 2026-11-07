@@ -30,7 +30,7 @@ export function ProjectCard({ project, size = "feature" }: ProjectCardProps) {
             className={cn(
               "transition-transform duration-500",
               project.framed
-                ? "absolute top-[7%] left-1/2 w-[86%] -translate-x-1/2 rounded-lg shadow-[0_4px_16px_rgba(0,0,0,0.12)] group-hover:-translate-y-1 sm:w-[72%]"
+                ? "absolute top-[7%] left-1/2 w-[86%] -translate-x-1/2 rounded-[8px] shadow-[0_4px_16px_rgba(0,0,0,0.12)] group-hover:-translate-y-1 sm:w-[72%]"
                 : "size-full object-cover group-hover:scale-[1.02]",
             )}
           />
