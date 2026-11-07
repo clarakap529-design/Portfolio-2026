@@ -16,7 +16,8 @@ export function ProjectCard({ project, size = "feature" }: ProjectCardProps) {
         href={project.href}
         aria-label={`View ${project.title}`}
         className={cn(
-          "group block overflow-hidden rounded-2xl transition-[filter] hover:brightness-[0.97] focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none",
+          "group block overflow-hidden transition-[filter] hover:brightness-[0.97] focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none",
+          project.framed ? "relative rounded-[4px]" : "rounded-2xl",
           project.tone === "stone" ? "bg-stone-card" : "bg-pale",
           isFeature ? "aspect-[3/2] sm:aspect-[1120/451]" : "aspect-[3/2]",
         )}
@@ -26,7 +27,12 @@ export function ProjectCard({ project, size = "feature" }: ProjectCardProps) {
           <img
             src={`${process.env.NEXT_PUBLIC_BASE_PATH}${project.image}`}
             alt=""
-            className="size-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+            className={cn(
+              "transition-transform duration-500",
+              project.framed
+                ? "absolute top-[7%] left-1/2 w-[86%] -translate-x-1/2 rounded-lg shadow-[0_4px_16px_rgba(0,0,0,0.12)] group-hover:-translate-y-1 sm:w-[72%]"
+                : "size-full object-cover group-hover:scale-[1.02]",
+            )}
           />
         ) : null}
       </a>

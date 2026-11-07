@@ -24,6 +24,8 @@ export type Project = {
   tone: "pale" | "stone";
   /** Optional path to an image in /public, e.g. "/work/security.png". */
   image?: string;
+  /** Show the image as a framed screenshot centered on the panel instead of filling it. */
+  framed?: boolean;
 };
 
 const placeholderSummary =
@@ -50,6 +52,8 @@ export const recentWork: Project[] = [
     tags: ["Charting", "Design Library", "Governance"],
     href: "#",
     tone: "pale",
+    image: "/work/colors-governance.png",
+    framed: true,
   },
 ];
 
