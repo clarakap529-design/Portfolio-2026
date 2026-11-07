@@ -4,7 +4,7 @@ export function ProjectTags({ tags }: { tags: string[] }) {
       {tags.map((tag) => (
         <li
           key={tag}
-          className="rounded-[4px] bg-pale px-3 py-1 font-mono text-sm leading-5 font-medium tracking-[-0.02em] text-olive"
+          className="rounded-[4px] bg-pale px-3 py-1 font-sans text-xs leading-4 font-medium tracking-[0.04em] text-olive uppercase"
         >
           {tag}
         </li>
