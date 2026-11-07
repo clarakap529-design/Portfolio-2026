@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 
 export const toneClass: Record<Project["tone"], string> = {
   pale: "bg-pale",
-  stone: "bg-stone-card",
+  stone: "bg-stone",
   gray: "bg-gray-02",
 };
 

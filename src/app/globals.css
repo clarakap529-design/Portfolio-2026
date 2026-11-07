@@ -7,7 +7,6 @@
   --stone-lightbg: #f9f2e2;
   --stone-limestone: #efe8d8;
   --stone-rock: #cfc5ae;
-  --stone-card: #f1ede4;
   --green-olive: #6f7355;
   --green-spring: #bdc776;
   --green-pale: #f2f5e6;
@@ -47,7 +46,6 @@
   --color-stone: var(--stone-lightbg);
   --color-limestone: var(--stone-limestone);
   --color-rock: var(--stone-rock);
-  --color-stone-card: var(--stone-card);
   --color-olive: var(--green-olive);
   --color-spring: var(--green-spring);
   --color-pale: var(--green-pale);

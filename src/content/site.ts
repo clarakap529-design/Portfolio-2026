@@ -110,21 +110,21 @@ export const recentWork: Project[] = [
     title: "Security",
     summary: placeholderSummary,
     tags: ["Security", "Platform", "Systems"],
-    tone: "gray",
+    tone: "stone",
   },
   {
     slug: "reporting-analysis",
     title: "Reporting Analysis",
     summary: placeholderSummary,
     tags: ["Agentic", "Reporting"],
-    tone: "gray",
+    tone: "stone",
   },
   {
     slug: "colors-governance",
     title: "Colors & Governance",
     summary: placeholderSummary,
     tags: ["Charting", "Design Library", "Governance"],
-    tone: "gray",
+    tone: "stone",
     image: "/work/colors-governance.png",
   },
 ];
@@ -135,14 +135,14 @@ export const caseStudies: Project[] = [
     title: "project 4",
     summary: placeholderSummary,
     tags: ["Security", "Platform", "Systems"],
-    tone: "pale",
+    tone: "gray",
   },
   {
     slug: "project-5",
     title: "project 5",
     summary: placeholderSummary,
     tags: ["Security", "Platform", "Systems"],
-    tone: "pale",
+    tone: "gray",
   },
 ];
 
