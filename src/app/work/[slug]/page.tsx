@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { ProjectMedia } from "@/components/project-media";
 import { ProjectTags } from "@/components/project-tags";
 import { SiteFooter } from "@/components/site-footer";
@@ -64,15 +64,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[slug]">)
       <main className="flex flex-1 flex-col">
         {/* 01 Overview */}
         <section aria-labelledby="overview" className="bg-stone pb-16 sm:pb-24">
-          <div className={`${container} flex flex-col gap-10 pt-8 sm:pt-12`}>
-            <Link
-              href="/#work"
-              className="inline-flex w-fit items-center gap-2 font-sans text-sm font-medium text-black/70 underline-offset-4 hover:text-black hover:underline"
-            >
-              <ArrowLeft aria-hidden className="size-4" />
-              All work
-            </Link>
-
+          <div className={`${container} flex flex-col gap-10 pt-12 sm:pt-16`}>
             <div className="flex max-w-[860px] flex-col gap-5">
               <ProjectTags tags={project.tags} />
               <h1
