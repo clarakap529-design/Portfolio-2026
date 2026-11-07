@@ -11,7 +11,7 @@ export default function Home() {
     <>
       <SiteHeader />
 
-      <div id="top" className="bg-pale">
+      <div id="top" className="bg-stone">
         <section className="mx-auto flex max-w-[1280px] flex-col items-start gap-8 px-5 pt-6 pb-14 sm:px-10 md:flex-row md:items-center md:gap-16 md:px-[120px] md:py-12">
           <Image
             src={profile}
