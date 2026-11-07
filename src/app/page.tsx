@@ -17,7 +17,7 @@ export default function Home() {
       <header className="sticky top-0 z-50 w-full bg-stone">
         <nav
           aria-label="Main"
-          className="flex h-[72px] w-full items-center gap-6 px-5 sm:gap-[39px] sm:px-12"
+          className="mx-auto flex h-[72px] w-full max-w-[1280px] items-center gap-6 px-5 sm:gap-[39px] sm:px-10 lg:px-20"
         >
           {navLinks.map((link, index) => (
             <a
