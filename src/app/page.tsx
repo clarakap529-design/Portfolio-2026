@@ -1,34 +1,15 @@
 import Image from "next/image";
 import { ProjectCard } from "@/components/project-card";
 import { SectionLabel } from "@/components/section-label";
+import { SiteFooter } from "@/components/site-footer";
+import { SiteHeader } from "@/components/site-header";
 import { caseStudies, recentWork, site } from "@/content/site";
 import profile from "@/assets/profile.jpg";
-
-const navLinks = [
-  { label: site.name, href: "#top" },
-  { label: "Work", href: "#work" },
-  { label: "About", href: "#about" },
-];
 
 export default function Home() {
   return (
     <>
-      <header className="sticky top-0 z-50 w-full bg-stone">
-        <nav
-          aria-label="Main"
-          className="mx-auto flex h-[72px] w-full max-w-[1280px] items-center gap-6 px-5 sm:gap-[39px] sm:px-10 lg:px-20"
-        >
-          {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="font-serif text-sm leading-[17px] font-medium text-black underline-offset-4 hover:underline"
-            >
-              {link.label}
-            </a>
-          ))}
-        </nav>
-      </header>
+      <SiteHeader />
 
       <div id="top" className="bg-stone">
         <section className="mx-auto flex max-w-[1280px] flex-col items-start gap-8 px-5 pt-6 pb-14 sm:px-10 md:flex-row md:items-center md:gap-16 md:px-[120px] md:py-12">
@@ -72,28 +53,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer id="about" className="bg-wood text-white">
-        <div className="mx-auto flex max-w-[1280px] flex-col gap-8 px-5 py-12 font-serif text-sm leading-[17.5px] font-medium tracking-[0.04em] sm:px-10 md:flex-row md:items-center md:gap-[72px] md:px-[160px] md:py-0 md:min-h-[197px]">
-          <ul className="flex shrink-0 flex-row gap-6 md:w-60 md:flex-col md:gap-[17.5px]">
-            <li>
-              <a href={site.email} className="underline-offset-4 hover:underline">
-                Email
-              </a>
-            </li>
-            <li>
-              <a href={site.linkedin} className="underline-offset-4 hover:underline">
-                Linked In
-              </a>
-            </li>
-          </ul>
-          <div className="max-w-[648px] md:py-6">
-            <h2 className="sr-only">About Clara</h2>
-            {site.about.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   );
 }
