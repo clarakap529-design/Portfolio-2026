@@ -40,10 +40,10 @@ export function ProjectCard({ project, size = "feature" }: ProjectCardProps) {
           isFeature && "max-w-[900px]",
         )}
       >
-        <h1 className="font-serif text-2xl leading-[30px] font-bold tracking-[0.04em] text-ink">
+        <h1 className="font-sans text-xl leading-7 font-semibold text-ink">
           {project.title}
         </h1>
-        <p className="text-base leading-[1.45] font-medium tracking-[-0.005em] text-muted-foreground sm:text-lg">
+        <p className="font-sans text-sm leading-[1.5] font-normal text-muted-foreground">
           {project.summary}
         </p>
         <ul aria-label="Tags" className="flex flex-wrap gap-2">
@@ -60,7 +60,7 @@ export function ProjectCard({ project, size = "feature" }: ProjectCardProps) {
           href={project.href}
           className={cn(
             buttonVariants(),
-            "h-auto rounded-xl bg-olive px-4 py-2 font-serif text-sm leading-5 font-bold hover:bg-olive/90",
+            "h-auto rounded-xl bg-olive px-4 py-2 font-sans text-sm leading-5 font-medium hover:bg-olive/90",
           )}
         >
           View
