@@ -22,10 +22,11 @@ export type Project = {
   href: string;
   /** Placeholder panel color, shown until an image is added. */
   tone: "pale" | "stone";
-  /** Optional path to an image in /public, e.g. "/work/security.png". */
+  /**
+   * Optional screenshot in /public, e.g. "/work/security.png". It sits centered near the
+   * top of the panel and is cropped by the panel's bottom edge, so a ~3:2 image works best.
+   */
   image?: string;
-  /** Show the image as a framed screenshot centered on the panel instead of filling it. */
-  framed?: boolean;
 };
 
 const placeholderSummary =
@@ -53,7 +54,6 @@ export const recentWork: Project[] = [
     href: "#",
     tone: "pale",
     image: "/work/colors-governance.png",
-    framed: true,
   },
 ];
 
