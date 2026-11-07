@@ -4,10 +4,15 @@
 
 /* Colors are the named fill styles from the Figma file. */
 :root {
-  --stone-lightbg: #f4efe4;
+  --stone-lightbg: #f9f2e2;
+  --stone-limestone: #efe8d8;
+  --stone-rock: #cfc5ae;
   --stone-card: #f1ede4;
   --green-olive: #6f7355;
-  --green-pale: #e2e5d4;
+  --green-spring: #bdc776;
+  --green-pale: #f2f5e6;
+  --wood-caramel: #cc8d53;
+  --wood-chestnut: #8e5331;
   --wood-dark: #51473d;
   --text-dark: #2e2e2e;
   --text-headline-2: #0034ad;
@@ -38,9 +43,14 @@
   --color-ring: var(--ring);
 
   --color-stone: var(--stone-lightbg);
+  --color-limestone: var(--stone-limestone);
+  --color-rock: var(--stone-rock);
   --color-stone-card: var(--stone-card);
   --color-olive: var(--green-olive);
+  --color-spring: var(--green-spring);
   --color-pale: var(--green-pale);
+  --color-caramel: var(--wood-caramel);
+  --color-chestnut: var(--wood-chestnut);
   --color-wood: var(--wood-dark);
   --color-ink: var(--text-dark);
   --color-headline-2: var(--text-headline-2);
