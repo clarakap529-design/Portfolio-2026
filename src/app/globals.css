@@ -74,7 +74,8 @@
   }
   html {
     @apply font-sans scroll-smooth;
-    scroll-padding-top: 1rem;
+    /* Keeps anchor targets clear of the 72px sticky nav. */
+    scroll-padding-top: calc(72px + 1rem);
   }
   body {
     @apply bg-background text-foreground;

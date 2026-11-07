@@ -3,6 +3,7 @@ import { ProjectCard } from "@/components/project-card";
 import { SectionLabel } from "@/components/section-label";
 import { caseStudies, recentWork, site } from "@/content/site";
 import profile from "@/assets/profile.jpg";
+import { cn } from "@/lib/utils";
 
 const navLinks = [
   { label: site.name, href: "#top" },
@@ -13,22 +14,27 @@ const navLinks = [
 export default function Home() {
   return (
     <>
-      <header id="top" className="bg-stone">
+      <header className="sticky top-0 z-50 w-full bg-stone">
         <nav
           aria-label="Main"
-          className="mx-auto flex h-[72px] max-w-[1280px] items-center gap-6 px-5 sm:gap-[39px] sm:px-12"
+          className="flex h-[72px] w-full items-center gap-6 px-5 sm:gap-[39px] sm:px-12"
         >
-          {navLinks.map((link) => (
+          {navLinks.map((link, index) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm leading-[17px] font-semibold text-black underline-offset-4 hover:underline"
+              className={cn(
+                "text-sm leading-[17px] text-black underline-offset-4 hover:underline",
+                index === 0 ? "font-serif font-medium" : "font-semibold",
+              )}
             >
               {link.label}
             </a>
           ))}
         </nav>
+      </header>
 
+      <div id="top" className="bg-stone">
         <section className="mx-auto flex max-w-[1280px] flex-col items-start gap-8 px-5 pt-6 pb-14 sm:px-10 md:flex-row md:items-center md:gap-16 md:px-[120px] md:py-12">
           <Image
             src={profile}
@@ -48,7 +54,7 @@ export default function Home() {
             </p>
           </div>
         </section>
-      </header>
+      </div>
 
       <main className="flex flex-1 flex-col gap-12 py-10 sm:gap-[72px]">
         <section aria-labelledby="work" className="flex flex-col gap-12 sm:gap-[72px]">
