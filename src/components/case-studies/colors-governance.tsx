@@ -515,7 +515,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
 
       <section aria-labelledby="tools" className="bg-pale py-4">
         <div className={`${container} flex flex-col gap-3`}>
-          <h2 id="tools" className="font-serif text-[28px] leading-[42px] tracking-[0.04em] text-ink">
+          <h2 id="tools" className="font-serif text-2xl font-medium tracking-[0.04em] text-ink">
             TOOLS
           </h2>
           <p className="max-w-[1072px] font-sans text-lg text-black/70">
