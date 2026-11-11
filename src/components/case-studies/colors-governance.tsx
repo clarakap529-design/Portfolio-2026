@@ -154,7 +154,7 @@ const influenceSteps = [
     ],
   },
   {
-    icon: "weights-white.svg",
+    icon: "group-white.svg",
     label: "02 - Buy-in",
     body: [
       "I had no authority over any of these teams, so I sought out a designer from each acquisition and pillar to represent their product area.",
