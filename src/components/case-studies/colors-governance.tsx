@@ -165,8 +165,8 @@ const influenceSteps = [
     icon: "accessibility-white.svg",
     label: "03 - a11y in mind",
     body: [
-      "I reached out to our accessibility team to get clarity on legal and nice-to-have requirements and get recommendations for best practices for interactions and handling contrast and styling.",
-      "We frequently checked in with our progress.",
+      "I brought in our accessibility team early to get clarity on what we needed to stay WCAG compliant, what was nice to have, and what best practice looked like for interactions, contrast and styling.",
+      "They stayed involved as reviewers, checking our progress at each milestone.",
     ],
   },
   {
