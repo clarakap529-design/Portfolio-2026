@@ -519,7 +519,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             TOOLS
           </h2>
           <p className="max-w-[1072px] font-sans text-sm leading-[22px] text-black">
-            These tools let us preview the colors across common chart types and simulate color blindness.
+            I needed to build tools that let us preview the colors across common chart types, simulate color blindness, and automate the contrast checks we’d otherwise do by hand.
           </p>
           <div className="flex flex-col items-center gap-10 py-6 md:flex-row md:gap-[88px]">
             <img
