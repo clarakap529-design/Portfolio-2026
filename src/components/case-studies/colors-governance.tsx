@@ -488,7 +488,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                   className="relative size-14"
                 />
               </div>
-              <div className="w-full text-black">
+              <div className="flex w-full flex-col gap-4 text-black">
                 <p className="font-serif text-lg leading-[22px] text-chestnut">{step.label}</p>
                 <p className="font-sans text-sm leading-[22px]">{step.body}</p>
               </div>
