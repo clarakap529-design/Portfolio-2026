@@ -474,7 +474,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         <ol className={`${container} grid gap-10 py-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16`}>
           {influenceSteps.map((step, i) => (
             <li key={step.icon} className="flex flex-col items-center gap-5">
-              <div className="relative flex size-[102px] items-center justify-center">
+              <div className="relative flex size-20 items-center justify-center">
                 <img
                   src={asset(`icons/circle-${i + 1}.png`)}
                   alt=""
@@ -483,9 +483,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 <img
                   src={asset(`icons/${step.icon}`)}
                   alt=""
-                  width={64}
-                  height={64}
-                  className="relative size-16"
+                  width={56}
+                  height={56}
+                  className="relative size-14"
                 />
               </div>
               <div className="w-full text-black">
