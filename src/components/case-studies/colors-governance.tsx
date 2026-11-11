@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element -- static export serves files from /public as-is */
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { LoopingVideo } from "@/components/looping-video";
 import { ProjectMedia } from "@/components/project-media";
 import { ProjectTags } from "@/components/project-tags";
 import { SectionHeading } from "@/components/section-heading";
@@ -522,13 +523,13 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             I needed to build tools that let us preview the colors across common chart types, simulate color blindness, and automate building out the charts we used to make by hand in Figma.
           </p>
           <div className="mx-auto flex w-full max-w-[520px] flex-col gap-14 py-6">
-            <img
-              src={asset("lovable-color-blind-simulator.png")}
-              alt="Color Blindness Simulator built in Lovable, comparing the 16-color palette under normal vision and protanopia"
-              width={2874}
-              height={1986}
-              loading="lazy"
-              className="aspect-[2874/1986] w-full object-cover"
+            <LoopingVideo
+              src={asset("color-blind-simulator.mp4")}
+              poster={asset("color-blind-simulator-poster.jpg")}
+              label="Screen recording of the Color Blindness Simulator built in Lovable, switching between color vision deficiencies and editing palette colors"
+              width={1040}
+              height={1070}
+              className="h-auto w-full"
             />
             <img
               src={asset("lovable-chart-preview.png")}
