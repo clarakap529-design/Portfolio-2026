@@ -531,13 +531,13 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               height={1070}
               className="h-auto w-full"
             />
-            <img
-              src={asset("lovable-chart-preview.png")}
-              alt="Lovable tool previewing the palette across donut, column, and line charts"
-              width={2876}
-              height={1976}
-              loading="lazy"
-              className="aspect-[2874/1986] w-full object-cover"
+            <LoopingVideo
+              src={asset("chart-preview.mp4")}
+              poster={asset("chart-preview-poster.jpg")}
+              label="Screen recording of the Lovable chart preview tool, adding measures to donut, column, and line charts and simulating color blindness on them"
+              width={1040}
+              height={956}
+              className="h-auto w-full"
             />
           </div>
           <p className="max-w-[1072px] pb-4 font-sans text-lg leading-[28.8px] text-black/70">
