@@ -524,14 +524,6 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           </p>
           <div className="mx-auto flex w-full max-w-[520px] flex-col gap-14 py-6">
             <LoopingVideo
-              src={asset("color-blind-simulator.mp4")}
-              poster={asset("color-blind-simulator-poster.jpg")}
-              label="Screen recording of the Color Blindness Simulator built in Lovable, switching between color vision deficiencies and editing palette colors"
-              width={1040}
-              height={1070}
-              className="h-auto w-full"
-            />
-            <LoopingVideo
               src={asset("chart-preview.mp4")}
               poster={asset("chart-preview-poster.jpg")}
               label="Screen recording of the Lovable chart preview tool, adding measures to donut, column, and line charts and simulating color blindness on them"
@@ -539,11 +531,20 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               height={956}
               className="h-auto w-full"
             />
+            <LoopingVideo
+              src={asset("color-blind-simulator.mp4")}
+              poster={asset("color-blind-simulator-poster.jpg")}
+              label="Screen recording of the Color Blindness Simulator built in Lovable, switching between color vision deficiencies and editing palette colors"
+              width={1040}
+              height={1070}
+              className="h-auto w-full"
+            />
           </div>
           <p className="mb-4 bg-olive px-7 py-4 font-sans text-sm leading-[30px] text-white">
             We collectively saw charts with 4–5 colors as the ‘optimal’ state. But picking the first two was
             challenging for a few reasons: 1) each acquisition had its own preferred brand color, and 2) HCM
-            customers wanted fun and friendly colors, while FIN customers preferred ‘serious’ colors.
+            customers wanted fun and friendly colors, while FIN customers preferred ‘serious’ colors. So our strategy
+            was a ‘neutral’ first color, a complementary second color, and a third ‘accent’ color.
           </p>
         </div>
       </section>
