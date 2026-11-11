@@ -24,10 +24,10 @@ function SectionTitle({ id, children }: { id: string; children: React.ReactNode 
 }
 
 /** White headline set on the green blob shape. */
-function Blob({ children }: { children: React.ReactNode }) {
+function Blob({ shape, children }: { shape: 1 | 2 | 3; children: React.ReactNode }) {
   return (
     <div className="relative flex size-[240px] shrink-0 items-center justify-center px-6 py-8 sm:size-[280px]">
-      <img src={asset("blob.png")} alt="" className="absolute inset-0 size-full rounded-[8px] object-cover" />
+      <img src={asset(`blob-${shape}.png`)} alt="" className="absolute inset-0 size-full object-contain" />
       <p className="relative text-center font-serif text-lg leading-[22px] font-bold text-white">{children}</p>
     </div>
   );
@@ -420,7 +420,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               ways, with different libraries, styles, and interactions.
             </p>
           </div>
-          <Blob>
+          <Blob shape={1}>
             The loudest complaint was the color palette, which wasn’t accessible and had been a customer request
             for years.
           </Blob>
@@ -536,8 +536,8 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         </div>
         <div className={`${narrowContainer} flex flex-col items-center gap-10 md:flex-row md:gap-16`}>
           <p className="flex-1 font-sans text-sm leading-[22px] text-black">BONUS</p>
-          <Blob>Create style guide &amp; specs in Figma</Blob>
-          <Blob>Created a figma plug-in to create charts</Blob>
+          <Blob shape={2}>Create style guide &amp; specs in Figma</Blob>
+          <Blob shape={3}>Created a figma plug-in to create charts</Blob>
         </div>
       </section>
 
