@@ -540,10 +540,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               className="h-auto w-full"
             />
           </div>
-          <p className="max-w-[1072px] pb-4 font-sans text-lg leading-[28.8px] text-black/70">
-            We developed three specialized palettes, each optimized for different data visualization scenarios.
-            Each palette underwent rigorous testing for contrast ratios, color blindness simulation, and
-            perceptual uniformity.
+          <p className="mb-4 bg-olive px-7 py-4 font-sans text-sm leading-[30px] text-white">
+            We collectively saw charts with 4–5 colors as the ‘optimal’ state. But picking the first two was
+            challenging for a few reasons: 1) each acquisition had its own preferred brand color, and 2) HCM
+            customers wanted fun and friendly colors, while FIN customers preferred ‘serious’ colors.
           </p>
         </div>
       </section>
