@@ -147,18 +147,22 @@ const acquisitionLibraries: Screenshot[] = [
 const influenceSteps = [
   {
     icon: "head-brain-white.svg",
+    label: "01 - Pragmatic Idea",
     body: "If teams were going to keep using different libraries, I could at least make them look the same. The timing helped: Workday’s brand refresh was underway, which gave me a natural reason to introduce a new accessible color palette instead of patching the old one.",
   },
   {
     icon: "weights-white.svg",
+    label: "02 - Assemble a Team",
     body: "I had no authority over any of these teams, so I built a group instead. I brought together one designer from each product area to represent their pillar, and together we chose the first five to six colors of the palette. Because every area had a voice in the decision, the palette was something they’d helped make, not something handed to them.",
   },
   {
     icon: "accessibility-white.svg",
+    label: "03 - a11y Partners",
     body: "Found partners with our internal accessibility team to align on requirements and nice to haves. guidelines, contrasts etc",
   },
   {
     icon: "office-tools-white.svg",
+    label: "04 - Building Tools",
     body: "To make those choices on evidence, I built color accessibility tools in Lovable. They let us test palette options, simulate color blindness conditions, and preview colors across common chart types. I also synced with our accessibility team along the way to confirm we were heading in the right direction.",
   },
 ];
@@ -485,7 +489,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 />
               </div>
               <div className="w-full text-black">
-                <p className="font-serif text-lg leading-[22px]">{i + 1}.</p>
+                <p className="font-serif text-lg leading-[22px]">{step.label}</p>
                 <p className="font-sans text-sm leading-[22px]">{step.body}</p>
               </div>
             </li>
