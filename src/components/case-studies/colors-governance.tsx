@@ -521,25 +521,23 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <p className="max-w-[1072px] font-sans text-sm leading-[22px] text-black">
             I needed to build tools that let us preview the colors across common chart types, simulate color blindness, and automate building out the charts we used to make by hand in Figma.
           </p>
-          <div className="flex flex-col items-center gap-10 py-6 md:flex-row md:gap-[88px]">
+          <div className="grid gap-14 py-6 md:grid-cols-2">
             <img
               src={asset("lovable-color-blind-simulator.png")}
               alt="Color Blindness Simulator built in Lovable, comparing the 16-color palette under normal vision and protanopia"
               width={2874}
               height={1986}
               loading="lazy"
-              className="aspect-[608/420] w-full object-cover md:w-[608px]"
+              className="aspect-[2874/1986] w-full object-cover"
             />
-            <div className="flex w-full flex-col gap-10 sm:flex-row md:w-[276px] md:flex-col">
-              <img
-                src={asset("lovable-chart-preview.png")}
-                alt="Lovable tool previewing the palette across donut, column, and line charts"
-                width={2876}
-                height={1976}
-                loading="lazy"
-                className="aspect-[276/190] w-full object-cover"
-              />
-            </div>
+            <img
+              src={asset("lovable-chart-preview.png")}
+              alt="Lovable tool previewing the palette across donut, column, and line charts"
+              width={2876}
+              height={1976}
+              loading="lazy"
+              className="aspect-[2874/1986] w-full object-cover"
+            />
           </div>
           <p className="max-w-[1072px] pb-4 font-sans text-lg leading-[28.8px] text-black/70">
             We developed three specialized palettes, each optimized for different data visualization scenarios.
