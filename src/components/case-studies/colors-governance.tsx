@@ -521,7 +521,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <p className="max-w-[1072px] font-sans text-sm leading-[22px] text-black">
             I needed to build tools that let us preview the colors across common chart types, simulate color blindness, and automate building out the charts we used to make by hand in Figma.
           </p>
-          <div className="grid gap-14 py-6 md:grid-cols-2">
+          <div className="mx-auto flex w-full max-w-[520px] flex-col gap-14 py-6">
             <img
               src={asset("lovable-color-blind-simulator.png")}
               alt="Color Blindness Simulator built in Lovable, comparing the 16-color palette under normal vision and protanopia"
