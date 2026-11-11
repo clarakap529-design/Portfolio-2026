@@ -453,8 +453,8 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               <ScreenshotThumb key={shot.file} shot={shot} />
             ))}
           </div>
-          <div className="grid items-center gap-x-8 gap-y-10 md:grid-cols-3">
-            <p className="leading-[22px]">
+          <div className="grid gap-x-8 gap-y-10 md:grid-cols-3">
+            <p className="leading-[22px] md:pt-[26px]">
               And acquisitions had their own entrenched charting libraries &amp; unique brand colors &amp;
               interactions.
             </p>
