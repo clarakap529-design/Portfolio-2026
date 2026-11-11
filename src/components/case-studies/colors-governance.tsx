@@ -163,7 +163,7 @@ const influenceSteps = [
   },
   {
     icon: "accessibility-white.svg",
-    label: "03 - a11y in mind",
+    label: "03 - Accessibility",
     body: [
       "I brought in our accessibility team early to clarify what we needed to stay WCAG compliant versus what was nice to have. We also aligned on best practices for interactions, contrast and styling.",
       "They stayed involved as reviewers, checking our progress at each milestone.",
