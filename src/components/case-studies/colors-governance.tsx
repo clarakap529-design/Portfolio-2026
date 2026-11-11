@@ -429,18 +429,20 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
 
       <section aria-labelledby="friction" className="flex flex-col gap-2 pt-4 pb-10">
         <SectionTitle id="friction">Organizational Friction</SectionTitle>
-        <div className={`${container} flex flex-col gap-4 font-sans text-sm text-black`}>
-          <p>
-            I took what I’d found to my Reporting PM, and we started to dig into the{" "}
-            <em className="font-medium">why.</em> There are three different ways to access a chart from the Aurora
-            library.
-          </p>
-          <div className="grid gap-8 md:grid-cols-3">
-            {auroraEntryPoints.map((shot) => (
-              <ScreenshotThumb key={shot.file} shot={shot} />
-            ))}
+        <div className={`${container} flex flex-col gap-14 font-sans text-sm text-black`}>
+          <div className="flex flex-col gap-6">
+            <p>
+              I took what I’d found to my Reporting PM, and we started to dig into the{" "}
+              <em className="font-medium">why.</em> There are three different ways to access a chart from the
+              Aurora library.
+            </p>
+            <div className="grid gap-x-8 gap-y-10 md:grid-cols-3">
+              {auroraEntryPoints.map((shot) => (
+                <ScreenshotThumb key={shot.file} shot={shot} />
+              ))}
+            </div>
           </div>
-          <div className="grid items-center gap-10 py-4 md:grid-cols-3">
+          <div className="grid items-center gap-x-8 gap-y-10 md:grid-cols-3">
             <p className="leading-[22px]">
               For Workday teams who were not bound to the Aurora library, meant they could choose for their own
               charting library but they often did not want to{" "}
@@ -451,12 +453,12 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               <ScreenshotThumb key={shot.file} shot={shot} />
             ))}
           </div>
-          <div className="flex flex-col gap-8 py-4 lg:flex-row lg:items-center">
-            <p className="flex-1 leading-[22px]">
+          <div className="grid items-center gap-x-8 gap-y-10 md:grid-cols-3">
+            <p className="leading-[22px]">
               And acquisitions had their own entrenched charting libraries &amp; unique brand colors &amp;
               interactions.
             </p>
-            <div className="grid gap-8 sm:grid-cols-2 lg:w-[730px] lg:shrink-0">
+            <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:col-span-2">
               {acquisitionLibraries.map((shot) => (
                 <ScreenshotThumb key={shot.file} shot={shot} />
               ))}
