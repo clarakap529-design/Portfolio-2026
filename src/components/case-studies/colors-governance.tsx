@@ -155,7 +155,7 @@ const influenceSteps = [
   },
   {
     icon: "weights-white.svg",
-    label: "02 - Recruiting",
+    label: "02 - Buy-in",
     body: [
       "I had no authority over any of these teams, so I sought out a designer from each acquisition and pillar to represent their product area.",
       "Together we chose the spectrum and diverging palettes, along with the first eight colors for the categorical series.",
