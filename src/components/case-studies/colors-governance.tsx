@@ -174,7 +174,7 @@ const influenceSteps = [
     label: "04 - Show, Don’t Tell",
     body: [
       "I needed a way to document our choices, compare options side by side, and take some of the subjectivity out of picking colors. So I built tools in Lovable that showed each palette on real charts.",
-      "They kept the designers aligned and empowered them to explore color options on their own.",
+      "The Lovable tools kept us aligned, documented our decisions, and empowered designers to explore color options on their own.",
     ],
   },
 ];
