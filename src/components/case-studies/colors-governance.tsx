@@ -171,7 +171,7 @@ const influenceSteps = [
   },
   {
     icon: "office-tools-white.svg",
-    label: "04 - Building Tools",
+    label: "04 - Show, Don’t Tell",
     body: [
       "I needed a way to document our choices, compare options side by side, and take some of the subjectivity out of picking colors. So I built tools in Lovable that showed each palette on real charts.",
       "They kept the designers aligned and empowered them to explore color options on their own.",
