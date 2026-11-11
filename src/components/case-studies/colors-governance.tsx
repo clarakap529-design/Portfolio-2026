@@ -539,14 +539,6 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 loading="lazy"
                 className="aspect-[276/190] w-full object-cover"
               />
-              <img
-                src={asset("lovable-diverging-palette.png")}
-                alt="Lovable tool simulating color blindness on the 21-band diverging palette"
-                width={2880}
-                height={1984}
-                loading="lazy"
-                className="aspect-[276/190] w-full object-cover"
-              />
             </div>
           </div>
           <p className="max-w-[1072px] pb-4 font-sans text-lg leading-[28.8px] text-black/70">
