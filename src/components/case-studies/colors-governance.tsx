@@ -146,19 +146,19 @@ const acquisitionLibraries: Screenshot[] = [
 
 const influenceSteps = [
   {
-    icon: "head-brain.svg",
+    icon: "head-brain-white.svg",
     body: "If teams were going to keep using different libraries, I could at least make them look the same. The timing helped: Workday’s brand refresh was underway, which gave me a natural reason to introduce a new accessible color palette instead of patching the old one.",
   },
   {
-    icon: "weights.svg",
+    icon: "weights-white.svg",
     body: "I had no authority over any of these teams, so I built a group instead. I brought together one designer from each product area to represent their pillar, and together we chose the first five to six colors of the palette. Because every area had a voice in the decision, the palette was something they’d helped make, not something handed to them.",
   },
   {
-    icon: "accessibility.svg",
+    icon: "accessibility-white.svg",
     body: "Found partners with our internal accessibility team to align on requirements and nice to haves. guidelines, contrasts etc",
   },
   {
-    icon: "office-tools.svg",
+    icon: "office-tools-white.svg",
     body: "To make those choices on evidence, I built color accessibility tools in Lovable. They let us test palette options, simulate color blindness conditions, and preview colors across common chart types. I also synced with our accessibility team along the way to confirm we were heading in the right direction.",
   },
 ];
@@ -470,7 +470,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         <ol className={`${container} grid gap-10 py-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16`}>
           {influenceSteps.map((step, i) => (
             <li key={step.icon} className="flex flex-col items-center gap-5">
-              <div className="relative flex size-[120px] items-center justify-center">
+              <div className="relative flex size-[102px] items-center justify-center">
                 <img
                   src={asset(`icons/circle-${i + 1}.png`)}
                   alt=""
