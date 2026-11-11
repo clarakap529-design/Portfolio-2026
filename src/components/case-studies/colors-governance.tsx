@@ -518,10 +518,8 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <h2 id="tools" className="font-serif text-2xl font-medium tracking-[0.04em] text-ink">
             TOOLS
           </h2>
-          <p className="max-w-[1072px] font-sans text-lg text-black/70">
-            To support the decision-making process, I created several color accessibility tools in Lovable to
-            evaluate palette options, simulate color blindness conditions and preview them across common chart
-            types.
+          <p className="max-w-[1072px] font-sans text-sm leading-[22px] text-black">
+            These tools let us preview the colors across common chart types and simulate color blindness.
           </p>
           <div className="flex flex-col items-center gap-10 py-6 md:flex-row md:gap-[88px]">
             <img
