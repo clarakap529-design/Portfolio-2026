@@ -453,16 +453,14 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               <ScreenshotThumb key={shot.file} shot={shot} />
             ))}
           </div>
-          <div className="grid gap-x-8 gap-y-10 md:grid-cols-3">
-            <p className="leading-[22px] md:pt-[26px]">
+          <div className="grid items-center gap-x-8 gap-y-10 sm:grid-cols-2 md:grid-cols-3">
+            <p className="leading-[22px] sm:col-span-2 md:col-span-1">
               And acquisitions had their own entrenched charting libraries &amp; unique brand colors &amp;
               interactions.
             </p>
-            <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:col-span-2">
-              {acquisitionLibraries.map((shot) => (
-                <ScreenshotThumb key={shot.file} shot={shot} />
-              ))}
-            </div>
+            {acquisitionLibraries.map((shot, i) => (
+              <ScreenshotThumb key={shot.file} shot={shot} className={i === 2 ? "md:col-start-2" : undefined} />
+            ))}
           </div>
         </div>
       </section>
