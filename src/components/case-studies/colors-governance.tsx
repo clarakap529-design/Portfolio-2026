@@ -489,7 +489,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 />
               </div>
               <div className="w-full text-black">
-                <p className="font-serif text-lg leading-[22px]">{step.label}</p>
+                <p className="font-serif text-lg leading-[22px] text-chestnut">{step.label}</p>
                 <p className="font-sans text-sm leading-[22px]">{step.body}</p>
               </div>
             </li>
