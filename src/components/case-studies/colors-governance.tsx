@@ -149,7 +149,7 @@ const influenceSteps = [
     icon: "head-brain-white.svg",
     label: "01 - Pragmatic Idea",
     body: [
-      "Unifying everyone on one library wasn’t possible this year, but at least all the teams could have charts that looked the same.",
+      "Creating a unified charting library was not on anyone’s roadmap this year, but at least all the teams could have charts that looked the same.",
       "Coincidentally, Workday had a brand refresh underway, which gave me the opportunity to update the color palette.",
     ],
   },
