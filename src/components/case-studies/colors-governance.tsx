@@ -173,8 +173,8 @@ const influenceSteps = [
     icon: "office-tools-white.svg",
     label: "04 - Building Tools",
     body: [
-      "To make those choices on evidence, I built color accessibility tools in Lovable.",
-      "They let us test palette options, simulate color blindness conditions, and preview colors across common chart types.",
+      "I built tools in Lovable to document our decisions and show the proposed palette in practice, which made it easy to share and explain.",
+      "They kept the designers aligned and empowered them to explore color options on their own.",
     ],
   },
 ];
