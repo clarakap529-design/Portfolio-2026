@@ -149,8 +149,8 @@ const influenceSteps = [
     icon: "head-brain-white.svg",
     label: "01 - Pragmatic Idea",
     body: [
-      "In the short term, it seemed unlikely the teams would share one library, but they could share one look.",
-      "Workday’s brand refresh gave me the moment to replace the old palette instead of patching it.",
+      "Unifying everyone on one library wasn’t possible this year, but at least all the teams could have charts that looked the same.",
+      "Coincidentally, Workday had a brand refresh underway, which gave me the opportunity to update the color palette.",
     ],
   },
   {
