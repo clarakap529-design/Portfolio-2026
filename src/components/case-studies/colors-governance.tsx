@@ -276,10 +276,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           </div>
           <div className="flex flex-col gap-6">
             <p className="leading-[22px]">
-              For Workday teams who were not bound to the Aurora library, meant they could choose for their own
-              charting library but they often did not want to{" "}
-              <em className="font-semibold">own, maintain or pay for it.</em> That often led to decision
-              paralysis and calls with me to suggest what library to use.
+              Teams not using report-backed charts or the Cards Framework were free to point their APIs at any
+              charting library, as long as they owned it. In many cases, though, they didn’t want to{" "}
+              <em className="font-semibold">pay for a license or maintain a bespoke library,</em> which led to
+              decision paralysis or “waiting it out” until an easier solution came along.
             </p>
             <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:grid-cols-[repeat(2,calc((100%-64px)/3))] md:justify-center">
               {ownLibraries.map((shot) => (
