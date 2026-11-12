@@ -541,10 +541,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             />
           </div>
           <p className="mb-4 bg-olive px-7 py-4 font-sans text-sm leading-[30px] text-white">
-            We collectively saw charts with 4–5 colors as the ‘optimal’ state. But picking the first two was
-            challenging for a few reasons: 1) each acquisition had its own preferred brand color, and 2) HCM
-            customers wanted fun and friendly colors, while FIN customers preferred ‘serious’ colors. So our strategy
-            was a ‘neutral’ first color, a complementary second color, and a third ‘accent’ color.
+            We agreed that 4–5 colors was the sweet spot, but the first two were hard to pick. Each acquisition had
+            its own brand color, and HCM customers wanted friendly colors while FIN customers wanted “serious” ones.
+            So we thought to lead with a neutral, followed by a complementary color, then an accent.
           </p>
         </div>
       </section>
