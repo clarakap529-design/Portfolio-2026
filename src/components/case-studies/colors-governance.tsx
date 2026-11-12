@@ -125,6 +125,10 @@ const acquisitionLibraries: Screenshot[] = [
   },
 ];
 
+/** Hand-drawn rectangle outline, stretched to fit its container. */
+const organicRect =
+  "M18 6C200 0 420 12 620 5S900 2 984 8C996 10 1000 22 998 40C995 70 1000 95 994 108C990 116 978 118 960 116C760 112 560 120 360 114S80 118 22 115C8 114 2 104 3 88C5 60 0 35 4 18C6 10 10 7 18 6Z";
+
 const influenceSteps = [
   {
     icon: "head-brain-white.svg",
@@ -304,10 +308,24 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
 
       <section aria-labelledby="influence" className="flex flex-col gap-2 pt-4 pb-10">
         <SectionTitle id="influence">Influence without Authority</SectionTitle>
-        <ol className={`${container} grid gap-10 py-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16`}>
+        <ol className={`${container} flex flex-col gap-6 py-4`}>
           {influenceSteps.map((step, i) => (
-            <li key={step.icon} className="flex flex-col items-center gap-5">
-              <div className="relative flex size-20 items-center justify-center">
+            <li
+              key={step.icon}
+              className="relative mx-auto flex w-full max-w-[880px] flex-col items-start gap-5 px-8 py-7 sm:flex-row sm:gap-8 sm:px-10"
+            >
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 1000 120"
+                preserveAspectRatio="none"
+                className={cn(
+                  "absolute inset-0 size-full overflow-visible fill-white stroke-chestnut",
+                  i % 2 === 1 && "-scale-x-100",
+                )}
+              >
+                <path vectorEffect="non-scaling-stroke" strokeWidth={2} d={organicRect} />
+              </svg>
+              <div className="relative flex size-20 shrink-0 items-center justify-center">
                 <img
                   src={asset(`icons/circle-${i + 1}.png`)}
                   alt=""
@@ -321,7 +339,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                   className="relative size-14"
                 />
               </div>
-              <div className="flex w-full flex-col gap-4 text-black">
+              <div className="relative flex w-full flex-col gap-4 text-black">
                 <p className="font-serif text-lg leading-[22px] text-chestnut">{step.label}</p>
                 <div className="flex flex-col gap-[22px] font-sans text-sm leading-[22px]">
                   {step.body.map((paragraph) => (
@@ -367,7 +385,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               preserveAspectRatio="none"
               className="absolute inset-0 size-full fill-olive"
             >
-              <path d="M18 6C200 0 420 12 620 5S900 2 984 8C996 10 1000 22 998 40C995 70 1000 95 994 108C990 116 978 118 960 116C760 112 560 120 360 114S80 118 22 115C8 114 2 104 3 88C5 60 0 35 4 18C6 10 10 7 18 6Z" />
+              <path d={organicRect} />
             </svg>
             <p className="relative font-sans text-sm leading-[30px] text-white">
               We agreed that 4–5 colors was the sweet spot, but the first two were hard to pick. Each acquisition
