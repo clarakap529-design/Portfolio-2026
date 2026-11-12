@@ -462,9 +462,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               give teams a shared standard to rally around. That was enough for leadership to take ownership.
             </blockquote>
           </div>
-          <dl className="grid grid-cols-2 gap-8 lg:flex">
+          <dl className="grid gap-8 md:grid-cols-3 md:gap-10">
             {outcomeStats.map((stat) => (
-              <div key={stat.unit} className="flex flex-col gap-1 border-t border-olive pt-4 lg:w-[251px] lg:last:w-[182px]">
+              <div key={stat.unit} className="flex flex-col gap-1 border-t border-olive pt-4">
                 <dt className="font-sans text-sm leading-[19.6px] text-muted-foreground">{stat.label}</dt>
                 <dd className="order-first font-serif leading-[48px] font-semibold whitespace-nowrap text-ink">
                   <span className="mr-3 text-[40px] sm:text-[48px]">{stat.value}</span>
