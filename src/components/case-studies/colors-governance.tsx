@@ -540,11 +540,22 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               className="h-auto w-full"
             />
           </div>
-          <p className="mb-4 bg-olive px-7 py-4 font-sans text-sm leading-[30px] text-white">
-            We agreed that 4–5 colors was the sweet spot, but the first two were hard to pick. Each acquisition
-            preferred to start with its own brand color, and HCM customers wanted friendly colors while FIN customers wanted “serious” ones.
-            So we thought to lead with a neutral, followed by a complementary color, then an accent.
-          </p>
+          <div className="relative mb-4 px-8 py-5">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 1000 120"
+              preserveAspectRatio="none"
+              className="absolute inset-0 size-full fill-olive"
+            >
+              <path d="M18 6C200 0 420 12 620 5S900 2 984 8C996 10 1000 22 998 40C995 70 1000 95 994 108C990 116 978 118 960 116C760 112 560 120 360 114S80 118 22 115C8 114 2 104 3 88C5 60 0 35 4 18C6 10 10 7 18 6Z" />
+            </svg>
+            <p className="relative font-sans text-sm leading-[30px] text-white">
+              We agreed that 4–5 colors was the sweet spot, but the first two were hard to pick. Each acquisition
+              preferred to start with its own brand color, and HCM customers wanted friendly colors while FIN
+              customers wanted “serious” ones. So we thought to lead with a neutral, followed by a complementary
+              color, then an accent.
+            </p>
+          </div>
         </div>
       </section>
 
