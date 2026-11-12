@@ -25,10 +25,10 @@ function SectionTitle({ id, children }: { id: string; children: React.ReactNode 
 }
 
 /** White headline set on the green blob shape. */
-function Blob({ shape, children }: { shape: 1 | 2 | 3; children: React.ReactNode }) {
+function Blob({ children }: { children: React.ReactNode }) {
   return (
     <div className="relative flex size-[240px] shrink-0 items-center justify-center px-6 py-8 sm:size-[280px]">
-      <img src={asset(`blob-${shape}.png`)} alt="" className="absolute inset-0 size-full object-contain" />
+      <img src={asset("blob.png")} alt="" className="absolute inset-0 size-full object-contain" />
       <p className="relative text-center font-serif text-lg leading-[22px] font-bold text-white">{children}</p>
     </div>
   );
@@ -181,201 +181,36 @@ const influenceSteps = [
 ];
 
 const outcomeStats = [
-  {
-    value: "9+",
-    unit: "teams",
-    label:
-      "team+ aligned on a new accessible color palette, there were featured in all the Rising 2026 demos",
-  },
-  { value: "2", unit: "libraries", label: "Clearly owned and maintained official Workday libraries" },
-  { value: "1", unit: "style guide", label: "1 source of truth for specs" },
-  { value: "1", unit: "plugin", label: "Figma plugin" },
+  { value: "9+", unit: "teams", label: "Aligned on the new accessible palette, featured in every Rising 2026 demo" },
+  { value: "2", unit: "libraries", label: "Official, owned and maintained, with acquisitions migrating over" },
+  { value: "1", unit: "palette", label: "Now Workday’s accessible standard for charts" },
 ];
 
 /* ---------- Usage guidelines flowchart (laid out on a fixed 1130 × 641 canvas) ---------- */
 
-type Arrow = {
-  file: string;
-  left: number;
-  top: number;
-  width: number;
-  height: number;
-  /** How far the SVG's stroke overhangs its box, as a CSS `inset`. */
-  inset: string;
-  transform?: string;
-};
-
-const flowArrows: Arrow[] = [
-  { file: "v47.svg", left: 239, top: 89, width: 82, height: 111, inset: "0 -1.83%", transform: "scaleY(-1)" },
-  { file: "v66.svg", left: 341, top: 90, width: 84, height: 108, inset: "0 -1.79%" },
-  { file: "v67.svg", left: 611, top: 89, width: 64, height: 114, inset: "0 -2.34%", transform: "scaleY(-1)" },
-  { file: "v68.svg", left: 725, top: 89, width: 68, height: 114, inset: "0 -2.21%" },
-  { file: "v62.svg", left: 816, top: 90, width: 164, height: 112, inset: "0 -0.91%", transform: "scaleX(-1)" },
-  { file: "v74.svg", left: 950, top: 89, width: 0, height: 111, inset: "0 -1.5px", transform: "rotate(180deg)" },
-  { file: "v49.svg", left: 1009, top: 89, width: 0, height: 112, inset: "0 -1.5px", transform: "rotate(180deg)" },
-  { file: "v54.svg", left: 239, top: 239.5, width: 0, height: 204.5, inset: "0 -8.66px" },
-  { file: "v45.svg", left: 426, top: 236, width: 0, height: 208, inset: "0 -8.66px" },
-  { file: "v46.svg", left: 611, top: 219, width: 0, height: 225, inset: "0 -8.66px" },
-  { file: "v70.svg", left: 611, top: 399, width: 150, height: 46, inset: "-3.26% -5.77% 0 0" },
-  { file: "v60.svg", left: 793, top: 327, width: 0, height: 117, inset: "0 -8.66px" },
-  { file: "v75.svg", left: 825, top: 230, width: 125, height: 214, inset: "0 -1.2% 0 -6.9%" },
-  { file: "v63.svg", left: 977, top: 228, width: 0, height: 216, inset: "0 -8.66px" },
-  { file: "v50.svg", left: 1009, top: 227, width: 0, height: 217, inset: "0 -8.66px" },
-  { file: "group2.svg", left: 239, top: 502, width: 770, height: 40, inset: "0 -1.12%" },
-];
-
-const dataSources = [
-  { left: 207, width: 260, title: "A “Report definition”.", body: ["Using an existing highly structured", "and formatted tabular data from a Report."] },
-  { left: 586, width: 260, title: "A data source.", body: ["Pulling directly from a collection", "of data in a data source."] },
-  { left: 901, width: 165, title: "“Somewhere”", body: ["External data or data that", "doesn’t live in OMS"] },
-];
-
-const flowColumns = [
+const deliverables = [
   {
-    left: 159,
-    charts: ["Scatter Plot", "Funnel", "more coming soon"],
-    interactions: ["Std Reporting hover tooltips", "Std Reporting on-click details", "Std Reporting drill-down"],
-    library: { kind: "RxP Wrapper", name: ["“Data Viz”", "(Highcharts)"] },
+    title: "Decision tree",
+    body: "Which chart library to use, based on where the data comes from.",
+    file: "artifacts/decision-tree.png",
+    alt: "Decision tree for choosing a charting library: start from where your data comes from, then the chart you need and the interactions you want, to reach a suggested library.",
+    fullSize: true,
   },
   {
-    left: 345,
-    charts: [
-      "Donut",
-      "Line",
-      "Column: Clustered, Stacked, 100%",
-      "Bar: Clustered, Stacked, 100%",
-      "Area: Overlaid, Stacked, 100%",
-      "Bubble",
-      "Waterfall",
-      "Heat map",
-    ],
-    interactions: ["Std Reporting hover tooltips", "Std Reporting on-click details", "Std Reporting drill-down"],
-    library: { kind: "GWT Wrapper", name: ["Aurora"] },
+    title: "Style guide",
+    body: "One source of truth for chart specs, colors and interactions.",
+    file: "artifacts/style-guide-placeholder.svg",
+    alt: "Charting style guide in Figma",
+    fullSize: false,
   },
   {
-    left: 531,
-    charts: ["Donut", "Line", "Column: Clustered, Stacked, 100%", "Area: Overlaid, Stacked, 100%", "Bubble", "Scatter plot"],
-    interactions: ["Std Aurora hover tooltips", "Std Aurora on-click details", "No drill-down"],
-    library: { kind: "Hub’s Card Framework", name: ["Aurora"] },
-  },
-  {
-    left: 713,
-    charts: [
-      "Trendline",
-      "Bar: Clustered, Stacked, 100%, Continuous aspect, Diverging",
-      "Waterfall",
-      "Heat map",
-      "KPI",
-      "Pictograph: Vert & Horz, Clustered",
-    ],
-    interactions: ["Customizable hover tooltips", "Customizable on-click details", "Customizable drill-down"],
-    library: { kind: "API", name: ["Aurora"] },
-  },
-  {
-    left: 903,
-    intro: "Common charts and...",
-    charts: ["Polar Donut", "Pie", "Radial Bar", "Candlestick", "Icicle", "and more..."],
-    interactions: ["Customizable hover tooltips", "Customizable on-click details", "Customizable drill-down"],
-    library: { kind: "API", name: ["Any bespoke Library"] },
+    title: "Figma plugin",
+    body: "Generates on-palette charts, so designers stop building them by hand.",
+    file: "artifacts/figma-plugin-placeholder.svg",
+    alt: "Figma plugin that generates charts in the new palette",
+    fullSize: false,
   },
 ];
-
-const flowRowLabels = [
-  { top: 6, text: "Where is your data coming from?" },
-  { top: 198, text: "What chart do you want to use?" },
-  { top: 454, text: "Desired Interactions" },
-  { top: 550, text: "Suggested Library" },
-];
-
-function UsageFlowchart() {
-  return (
-    <div className="-mx-5 overflow-x-auto px-5 sm:-mx-10 sm:px-10 lg:mx-0 lg:px-0">
-      <div
-        role="img"
-        aria-label="Decision tree for choosing a charting library: start from where your data comes from, then the chart you need and the interactions you want, to reach a suggested library."
-        className="relative h-[641px] w-[1080px] shrink-0 bg-white font-sans text-black"
-      >
-        {flowArrows.map((arrow) => (
-          <div
-            key={arrow.file}
-            aria-hidden
-            className="absolute"
-            style={{
-              left: arrow.left,
-              top: arrow.top,
-              width: arrow.width,
-              height: arrow.height,
-              transform: arrow.transform,
-            }}
-          >
-            <img src={asset(`flow/${arrow.file}`)} alt="" className="absolute block max-w-none" style={{ inset: arrow.inset }} />
-          </div>
-        ))}
-
-        {flowRowLabels.map((label) => (
-          <p
-            key={label.text}
-            className="absolute right-[calc(100%-130px)] w-[130px] text-right text-sm leading-[1.25] font-semibold"
-            style={{ top: label.top }}
-          >
-            {label.text}
-          </p>
-        ))}
-
-        {dataSources.map((source) => (
-          <div
-            key={source.title}
-            className="absolute top-[6px] rounded-[8px] bg-[#eaedf0] px-4 py-3 text-xs leading-[1.25] tracking-[-0.01em]"
-            style={{ left: source.left, width: source.width }}
-          >
-            <p>{source.title}</p>
-            <p className="mt-[15px]">
-              {source.body.map((line) => (
-                <span key={line} className="block whitespace-nowrap">
-                  {line}
-                </span>
-              ))}
-            </p>
-          </div>
-        ))}
-
-        {flowColumns.map((column) => (
-          <div key={column.left}>
-            <div
-              className="absolute top-[198px] w-[160px] rounded-[8px] bg-[#ecfeff] py-2 pr-1 text-xs leading-[1.25]"
-              style={{ left: column.left }}
-            >
-              {column.intro ? <p>{column.intro}</p> : null}
-              <ul className="list-disc pl-[18px]">
-                {column.charts.map((chart) => (
-                  <li key={chart}>{chart}</li>
-                ))}
-              </ul>
-            </div>
-            <ul
-              className="absolute top-[456px] w-[160px] list-disc pl-[15px] text-[10px] leading-[1.25]"
-              style={{ left: column.left }}
-            >
-              {column.interactions.map((interaction) => (
-                <li key={interaction}>{interaction}</li>
-              ))}
-            </ul>
-            <div className="absolute top-[551px] flex w-[160px] flex-col" style={{ left: column.left }}>
-              <p className="truncate rounded-t-[2px] bg-[#1f262e] px-1 py-0.5 text-center text-[11px] leading-4 font-bold text-white uppercase">
-                {column.library.kind}
-              </p>
-              <p className="flex h-[54px] flex-col items-center justify-center rounded-b-[8px] border border-[#3b3b3b] bg-white px-4 py-3 text-center text-xs leading-[1.25]">
-                {column.library.name.map((line) => (
-                  <span key={line}>{line}</span>
-                ))}
-              </p>
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
 
 export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
   return (
@@ -437,7 +272,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               ways, with different libraries, styles, and interactions.
             </p>
           </div>
-          <Blob shape={1}>
+          <Blob>
             The loudest complaint was the color palette, which wasn’t accessible and had been a customer request
             for years.
           </Blob>
@@ -559,16 +394,50 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         </div>
       </section>
 
-      <section aria-labelledby="guidelines" className="flex flex-col gap-2 pt-4 pb-10">
-        <SectionTitle id="guidelines">Usage Guidelines</SectionTitle>
-        <div className={`${container} flex flex-col gap-10 py-4`}>
-          <p className="font-sans text-sm leading-[22px] text-black/70">Created usage guidelines</p>
-          <UsageFlowchart />
-        </div>
-        <div className={`${narrowContainer} flex flex-col items-center gap-10 md:flex-row md:gap-16`}>
-          <p className="flex-1 font-sans text-sm leading-[22px] text-black">BONUS</p>
-          <Blob shape={2}>Create style guide &amp; specs in Figma</Blob>
-          <Blob shape={3}>Created a figma plug-in to create charts</Blob>
+      <section aria-labelledby="delivered" className="flex flex-col gap-2 pt-4 pb-10">
+        <SectionTitle id="delivered">What I delivered (to the design org)</SectionTitle>
+        <div className={`${container} flex flex-col gap-8 py-4 font-sans text-sm text-black`}>
+          <p className="max-w-[720px] leading-[22px]">
+            With the palette settled, I packaged it so any team could pick the right chart and apply it
+            consistently.
+          </p>
+          <ul className="grid gap-x-8 gap-y-10 md:grid-cols-3">
+            {deliverables.map((item) => {
+              const image = (
+                <img
+                  src={asset(item.file)}
+                  alt={item.alt}
+                  width={1080}
+                  height={641}
+                  loading="lazy"
+                  className="aspect-[1080/641] w-full bg-white object-contain"
+                />
+              );
+              return (
+                <li key={item.title} className="flex flex-col gap-4">
+                  <div className="overflow-hidden shadow-[0_2px_8px_rgba(31,38,46,0.08),0_1px_4px_rgba(31,38,46,0.12)]">
+                    {item.fullSize ? (
+                      <a
+                        href={asset(item.file)}
+                        target="_blank"
+                        rel="noreferrer"
+                        aria-label={`Open the full-size ${item.title.toLowerCase()} in a new tab`}
+                        className="block transition-opacity hover:opacity-85"
+                      >
+                        {image}
+                      </a>
+                    ) : (
+                      image
+                    )}
+                  </div>
+                  <div className="flex flex-col gap-2">
+                    <h3 className="font-serif text-lg leading-[22px] text-chestnut">{item.title}</h3>
+                    <p className="leading-[22px]">{item.body}</p>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
         </div>
       </section>
 
@@ -578,39 +447,19 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <div className="grid gap-12 md:grid-cols-2">
             <div className="flex flex-col gap-6">
               <SectionHeading id="outcome" number="05" label="Outcome" title="Outcome" />
-              <div className="max-w-[418px] font-sans text-base leading-[26.4px] text-muted-foreground">
+              <div className="flex max-w-[418px] flex-col gap-4 font-sans text-base leading-[26.4px] text-muted-foreground">
                 <p>
-                  I created a shared charting system for Workday: new styling guidelines, plugins, and guidance on
-                  which library to use when. Charting still isn’t one library, but it’s no longer unmanaged. There
-                  are now three official, maintained options, each with a clear purpose:
+                  A year later, the work had outgrown the Reporting team. I raised the fragmentation to design org
+                  leadership, and it became an org priority. Workday now has two official charting libraries, each
+                  clearly owned and maintained, and acquisitions are encouraged to adopt them or migrate over.
                 </p>
-                <ul className="list-disc pl-6">
-                  <li>Reporting library (Highcharts): an updated library for charts backed by reports.</li>
-                  <li>
-                    IXP charts: ready-made charts that teams can point to directly or use through the Cards
-                    Framework.
-                  </li>
-                  <li>Sana (Plotly): the AI experience keeps its own library, since its charts are generated differently.</li>
-                </ul>
-                <p>
-                  All three follow the same accessible palette and style guidelines, so a chart looks consistent
-                  regardless of which one produces it. Designers and developers now have a documented way to
-                  choose, instead of each team deciding alone.
-                </p>
+                <p>The palette we built together became Workday’s accessible charting palette, used across both libraries.</p>
               </div>
             </div>
-            <figure className="flex h-fit flex-col gap-3 border-l border-olive pl-6">
-              <blockquote className="font-serif text-xl leading-[1.45] text-ink sm:text-2xl">
-                I see three libraries as a stopgap, not the end state. The deeper question is where a chart’s data
-                comes from and whether the chart is saved. A chart built in Report Writer and the same chart in
-                Workday should be identical, while a chart generated by an AI tool may legitimately differ. Until
-                teams can answer how charts are generated and persisted, ownership will stay split. That’s the next
-                problem I’d want to solve.
-              </blockquote>
-              <figcaption className="font-mono text-xs font-medium tracking-[0.08em] text-olive uppercase">
-                Name, Title
-              </figcaption>
-            </figure>
+            <blockquote className="h-fit border-l border-olive pl-6 font-serif text-xl leading-[1.45] text-ink sm:text-2xl">
+              I didn’t have the authority to consolidate libraries. What I could do was make the problem visible and
+              give teams a shared standard to rally around. That was enough for leadership to take ownership.
+            </blockquote>
           </div>
           <dl className="grid grid-cols-2 gap-8 lg:flex">
             {outcomeStats.map((stat) => (
