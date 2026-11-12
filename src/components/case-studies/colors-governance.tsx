@@ -129,6 +129,10 @@ const acquisitionLibraries: Screenshot[] = [
 const organicRect =
   "M18 6C200 0 420 12 620 5S900 2 984 8C996 10 1000 22 998 40C995 70 1000 95 994 108C990 116 978 118 960 116C760 112 560 120 360 114S80 118 22 115C8 114 2 104 3 88C5 60 0 35 4 18C6 10 10 7 18 6Z";
 
+/** Subtler hand-drawn outline for the influence cards. */
+const cardOutline =
+  "M14 4C250 2 500 5 750 3S960 4 986 4C994 5 997 10 997 18C996 45 998 80 997 104C997 112 993 116 985 116C750 117 500 115 250 117S40 116 15 116C7 116 3 112 3 104C4 80 2 45 3 18C3 9 7 4 14 4Z";
+
 const influenceSteps = [
   {
     icon: "head-brain-white.svg",
@@ -319,11 +323,11 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 viewBox="0 0 1000 120"
                 preserveAspectRatio="none"
                 className={cn(
-                  "absolute inset-0 size-full overflow-visible fill-white stroke-chestnut",
+                  "absolute inset-0 size-full overflow-visible fill-white stroke-[#cfc5ae]",
                   i % 2 === 1 && "-scale-x-100",
                 )}
               >
-                <path vectorEffect="non-scaling-stroke" strokeWidth={2} d={organicRect} />
+                <path vectorEffect="non-scaling-stroke" strokeWidth={2} d={cardOutline} />
               </svg>
               <div className="relative flex size-20 shrink-0 items-center justify-center">
                 <img
