@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { LoopingVideo } from "@/components/looping-video";
-import { ProjectMedia } from "@/components/project-media";
 import { ProjectTags } from "@/components/project-tags";
 import { SectionLabel } from "@/components/section-label";
 import { projectHref, type Project } from "@/content/site";
@@ -484,10 +483,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         <div className={`${container} flex justify-end`}>
           <Link
             href={projectHref(next)}
-            className="group flex w-full items-center gap-6 rounded-[4px] border border-black/10 px-4 py-2 transition-colors hover:bg-gray-01 sm:w-auto"
+            className="group flex w-full items-center gap-6 rounded-[4px] border border-black/10 px-6 py-4 transition-colors hover:bg-gray-01 sm:w-auto"
           >
-            <ProjectMedia image={next.image} tone={next.tone} className="aspect-[3/2] w-32 shrink-0 sm:w-64" />
-            <div className="flex flex-1 flex-col gap-2 sm:w-[133px] sm:flex-none">
+            <div className="flex flex-1 flex-col gap-2 sm:flex-none">
               <p className="font-mono text-xs leading-4 font-medium tracking-[0.08em] text-olive uppercase">
                 Next project
               </p>
