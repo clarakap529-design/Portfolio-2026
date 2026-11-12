@@ -4,7 +4,6 @@ import { ArrowRight } from "lucide-react";
 import { LoopingVideo } from "@/components/looping-video";
 import { ProjectMedia } from "@/components/project-media";
 import { ProjectTags } from "@/components/project-tags";
-import { SectionHeading } from "@/components/section-heading";
 import { SectionLabel } from "@/components/section-label";
 import { projectHref, type Project } from "@/content/site";
 import { cn } from "@/lib/utils";
@@ -401,7 +400,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             With the palette settled, I packaged it so any team could pick the right chart and apply it
             consistently.
           </p>
-          <ul className="grid gap-x-8 gap-y-10 md:grid-cols-3">
+          <ul className="flex flex-col gap-14">
             {deliverables.map((item) => {
               const image = (
                 <img
@@ -414,7 +413,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 />
               );
               return (
-                <li key={item.title} className="flex flex-col gap-4">
+                <li
+                  key={item.title}
+                  className="grid items-center gap-6 md:grid-cols-[minmax(0,600px)_minmax(0,300px)] md:gap-12"
+                >
                   <div className="overflow-hidden shadow-[0_2px_8px_rgba(31,38,46,0.08),0_1px_4px_rgba(31,38,46,0.12)]">
                     {item.fullSize ? (
                       <a
@@ -431,7 +433,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                     )}
                   </div>
                   <div className="flex flex-col gap-2">
-                    <h3 className="font-serif text-lg leading-[22px] text-chestnut">{item.title}</h3>
+                    <h3 className="font-serif text-xl leading-7 text-chestnut">{item.title}</h3>
                     <p className="leading-[22px]">{item.body}</p>
                   </div>
                 </li>
@@ -442,11 +444,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
       </section>
 
       <section aria-labelledby="outcome" className="bg-stone py-6">
-        <SectionTitle id="outcome-label">And in the end...</SectionTitle>
+        <SectionTitle id="outcome">Outcomes</SectionTitle>
         <div className={`${container} flex flex-col gap-12 pb-16`}>
           <div className="grid gap-12 md:grid-cols-2">
             <div className="flex flex-col gap-6">
-              <SectionHeading id="outcome" number="05" label="Outcome" title="Outcome" />
               <div className="flex max-w-[418px] flex-col gap-4 font-sans text-base leading-[26.4px] text-muted-foreground">
                 <p>
                   A year later, the work had outgrown the Reporting team. I raised the fragmentation to design org
