@@ -39,23 +39,20 @@ type Screenshot = {
   file: string;
   width: number;
   height: number;
-  /** Where the screenshot sits inside its 245px-tall crop window, as CSS lengths. */
-  crop: { width: string; left: string; top: string };
 };
 
 function ScreenshotThumb({ shot, className }: { shot: Screenshot; className?: string }) {
   return (
     <figure className={cn("flex min-w-0 flex-col gap-2 text-center text-black", className)}>
       <p className="font-sans text-sm leading-[1.25] font-medium">{shot.title}</p>
-      <div className="relative h-[245px] w-full overflow-hidden bg-white shadow-[0_2px_8px_rgba(31,38,46,0.08),0_1px_4px_rgba(31,38,46,0.12)]">
+      <div className="relative aspect-[4/3] w-full overflow-hidden bg-white shadow-[0_2px_8px_rgba(31,38,46,0.08),0_1px_4px_rgba(31,38,46,0.12)]">
         <img
           src={asset(shot.file)}
           alt={`${shot.title} chart in ${shot.caption.replace(/^Product examples?:\s*/, "")}`}
           width={shot.width}
           height={shot.height}
           loading="lazy"
-          className="absolute h-auto max-w-none"
-          style={shot.crop}
+          className="absolute inset-0 size-full object-cover object-top"
         />
       </div>
       <figcaption className="font-sans text-xs leading-[1.25]">{shot.caption}</figcaption>
@@ -70,7 +67,6 @@ const auroraEntryPoints: Screenshot[] = [
     file: "aurora-report-writer.png",
     width: 2222,
     height: 1994,
-    crop: { width: "117.95%", left: "-2.27%", top: "0px" },
   },
   {
     title: "Directly to Aurora",
@@ -78,7 +74,6 @@ const auroraEntryPoints: Screenshot[] = [
     file: "aurora-discovery-boards.png",
     width: 1780,
     height: 1038,
-    crop: { width: "133.8%", left: "-25.28%", top: "-2px" },
   },
   {
     title: "Charts generated thru Cards Framework",
@@ -86,7 +81,6 @@ const auroraEntryPoints: Screenshot[] = [
     file: "aurora-cards-framework.png",
     width: 1920,
     height: 1080,
-    crop: { width: "127.84%", left: "-22.73%", top: "0px" },
   },
 ];
 
@@ -97,7 +91,6 @@ const ownLibraries: Screenshot[] = [
     file: "highcharts-resource-scheduling.png",
     width: 2160,
     height: 1365,
-    crop: { width: "108.75%", left: "0.1%", top: "5px" },
   },
   {
     title: "D3",
@@ -105,7 +98,6 @@ const ownLibraries: Screenshot[] = [
     file: "d3-prism.png",
     width: 1440,
     height: 1090,
-    crop: { width: "100.1%", left: "-0.1%", top: "0.5px" },
   },
 ];
 
@@ -116,7 +108,6 @@ const acquisitionLibraries: Screenshot[] = [
     file: "recharts-peakon.png",
     width: 1416,
     height: 876,
-    crop: { width: "130.65%", left: "-20.72%", top: "1px" },
   },
   {
     title: "Nivo",
@@ -124,7 +115,6 @@ const acquisitionLibraries: Screenshot[] = [
     file: "nivo-vndly.png",
     width: 1250,
     height: 1899,
-    crop: { width: "99.72%", left: "0.28%", top: "-50px" },
   },
   {
     title: "Plotly",
@@ -132,15 +122,6 @@ const acquisitionLibraries: Screenshot[] = [
     file: "plotly-sana.png",
     width: 2372,
     height: 2232,
-    crop: { width: "98.84%", left: "0px", top: "0px" },
-  },
-  {
-    title: "Highcharts",
-    caption: "Product examples: Adaptive Planning",
-    file: "highcharts-adaptive-planning.png",
-    width: 3060,
-    height: 1980,
-    crop: { width: "105.78%", left: "-3.18%", top: "0px" },
   },
 ];
 
@@ -309,9 +290,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <div className="flex flex-col gap-6">
             <p className="leading-[22px]">
               And acquisitions had their own entrenched charting libraries &amp; unique brand colors &amp;
-              interactions.
+              interactions. Customers moving between products saw the same data styled and behaving
+              differently, which made Workday feel like several products stitched together rather than one.
             </p>
-            <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:grid-cols-[repeat(2,calc((100%-64px)/3))] md:justify-center">
+            <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:grid-cols-3">
               {acquisitionLibraries.map((shot) => (
                 <ScreenshotThumb key={shot.file} shot={shot} />
               ))}
