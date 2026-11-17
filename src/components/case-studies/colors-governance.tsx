@@ -461,8 +461,8 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               </div>
             </div>
             <blockquote className="h-fit border-l border-olive pl-6 font-serif text-xl leading-[1.45] text-ink sm:text-2xl">
-              I didn’t have the authority to consolidate libraries. What I could do was make the problem visible and
-              give teams a shared standard to rally around. That was enough for leadership to take ownership.
+              Product leads still come to me when they’re deciding how to chart their data. I use the usage guidelines
+              to walk them through the options and help them pick the library and palette that fit their product.
             </blockquote>
           </div>
           <dl className="grid gap-8 md:grid-cols-3 md:gap-10">
