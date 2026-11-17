@@ -472,10 +472,21 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               </div>
             ))}
           </dl>
-          <blockquote className="h-fit max-w-[720px] border-l border-olive pl-6 font-serif text-xl leading-[1.45] text-ink sm:text-2xl">
-            Looking back, the style guide mattered most as a foundation, not a document. It now underpins Workday’s
-            design MCP: designers ask Cursor for a “Workday chart,” and the palette and styling rules I wrote shape
-            what comes back. The usage guidelines are still where people start to understand report-backed charts.
+          <blockquote className="relative mx-auto max-w-[880px] px-8 py-8 sm:px-12 sm:py-10">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 1000 120"
+              preserveAspectRatio="none"
+              className="absolute inset-0 size-full fill-wood"
+            >
+              <path d={cardOutline} />
+            </svg>
+            <p className="relative font-serif text-xl leading-[1.45] text-white sm:text-2xl">
+              Looking back, the style guide mattered most as a foundation, not a document. It now underpins
+              Workday’s design MCP: designers ask Cursor for a “Workday chart,” and the palette and styling rules I
+              wrote shape what comes back. The usage guidelines are still where people start to understand
+              report-backed charts.
+            </p>
           </blockquote>
         </div>
       </section>
