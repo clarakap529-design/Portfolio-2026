@@ -460,22 +460,22 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 <p>The palette we built together became Workday’s accessible charting palette, used across both libraries.</p>
               </div>
             </div>
-            <blockquote className="h-fit border-l border-olive pl-6 font-serif text-xl leading-[1.45] text-ink sm:text-2xl">
-              Product leads still come to me when they’re deciding how to chart their data. I use the usage guidelines
-              to walk them through the options and help them pick the library and palette that fit their product.
-            </blockquote>
           </div>
-          <dl className="grid gap-8 md:grid-cols-3 md:gap-10">
+          <dl className="grid gap-8 sm:grid-cols-3 sm:gap-6 lg:gap-10">
             {outcomeStats.map((stat) => (
               <div key={stat.unit} className="flex flex-col gap-1 border-t border-olive pt-4">
                 <dt className="font-sans text-sm leading-[19.6px] text-muted-foreground">{stat.label}</dt>
-                <dd className="order-first font-serif leading-[48px] font-semibold whitespace-nowrap text-ink">
-                  <span className="mr-3 text-[40px] sm:text-[48px]">{stat.value}</span>
-                  <span className="text-2xl">{stat.unit}</span>
+                <dd className="order-first font-serif leading-[40px] font-semibold whitespace-nowrap text-ink">
+                  <span className="mr-2 text-[32px]">{stat.value}</span>
+                  <span className="text-xl">{stat.unit}</span>
                 </dd>
               </div>
             ))}
           </dl>
+          <blockquote className="h-fit max-w-[720px] border-l border-olive pl-6 font-serif text-xl leading-[1.45] text-ink sm:text-2xl">
+            Product leads still come to me when they’re deciding how to chart their data. I use the usage guidelines
+            to walk them through the options and help them pick the library and palette that fit their product.
+          </blockquote>
         </div>
       </section>
 
