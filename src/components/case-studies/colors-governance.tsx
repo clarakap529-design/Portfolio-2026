@@ -473,8 +473,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             ))}
           </dl>
           <blockquote className="h-fit max-w-[720px] border-l border-olive pl-6 font-serif text-xl leading-[1.45] text-ink sm:text-2xl">
-            Product leads still come to me when they’re deciding how to chart their data. I use the usage guidelines
-            to walk them through the options and help them pick the library and palette that fit their product.
+            My style guide set the foundation for Workday’s design MCP. Designers now ask Cursor for a “Workday
+            chart,” and the palette and styling rules I wrote shape what comes back. The usage guidelines are still
+            the starting point for understanding report-backed charts.
           </blockquote>
         </div>
       </section>
