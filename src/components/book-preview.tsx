@@ -79,7 +79,7 @@ function PageFace({
           }}
           aria-label={`Enlarge page ${number}`}
           className={cn(
-            "absolute top-3 flex size-8 items-center justify-center rounded-full bg-black/55 text-white opacity-0 transition-opacity group-hover/page:opacity-100 focus-visible:opacity-100",
+            "absolute top-3 flex size-8 cursor-zoom-in items-center justify-center rounded-full bg-white/90 text-ink opacity-70 shadow-[0_1px_4px_rgba(0,0,0,0.2)] transition-opacity hover:opacity-100 focus-visible:opacity-100",
             side === "left" ? "left-3" : "right-3",
           )}
         >
