@@ -136,6 +136,7 @@ export const caseStudies: Project[] = [
     summary: placeholderSummary,
     tags: ["Security", "Platform", "Systems"],
     tone: "gray",
+    image: "/work/project-4.png",
   },
   {
     slug: "project-5",
