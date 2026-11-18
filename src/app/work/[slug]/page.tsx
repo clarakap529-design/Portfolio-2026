@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { ColorsGovernanceCaseStudy } from "@/components/case-studies/colors-governance";
+import { Security101CaseStudy } from "@/components/case-studies/security-101";
 import { ProjectMedia } from "@/components/project-media";
 import { ProjectTags } from "@/components/project-tags";
 import { SectionHeading } from "@/components/section-heading";
@@ -31,8 +32,9 @@ export async function generateMetadata({ params }: PageProps<"/work/[slug]">): P
 const container = "mx-auto w-full max-w-[1280px] px-5 sm:px-10 lg:px-20";
 
 /** Projects with a hand-built case study instead of the standard template. */
-const caseStudies: Record<string, (props: { next: Project }) => React.ReactNode> = {
+const caseStudies: Record<string, (props: { project: Project; next: Project }) => React.ReactNode> = {
   "colors-governance": ColorsGovernanceCaseStudy,
+  "project-4": Security101CaseStudy,
 };
 
 export default async function ProjectPage({ params }: PageProps<"/work/[slug]">) {
@@ -48,7 +50,7 @@ export default async function ProjectPage({ params }: PageProps<"/work/[slug]">)
     return (
       <>
         <SiteHeader />
-        <CaseStudy next={next} />
+        <CaseStudy project={project} next={next} />
         <SiteFooter />
       </>
     );
