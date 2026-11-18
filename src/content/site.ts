@@ -132,9 +132,10 @@ export const recentWork: Project[] = [
 export const caseStudies: Project[] = [
   {
     slug: "project-4",
-    title: "project 4",
-    summary: placeholderSummary,
-    tags: ["Security", "Platform", "Systems"],
+    title: "Security 101",
+    summary:
+      "Workday security is powerful but hard to learn. I created Security 101 to teach internal teams how it works, from the core concepts up.",
+    tags: ["Security", "Systems"],
     tone: "gray",
     image: "/work/project-4.png",
   },
