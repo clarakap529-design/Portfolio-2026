@@ -15,6 +15,8 @@ type ProjectMediaProps = {
   className?: string;
   /** Width classes for the framed image; narrower suits wide panels. */
   imageWidth?: string;
+  /** Top offset classes for the framed image; a larger offset crops more off the bottom. */
+  imageTop?: string;
   /** Shown in the empty panel until an image is added; leave out to keep the panel blank. */
   placeholderLabel?: string;
 };
@@ -25,6 +27,7 @@ export function ProjectMedia({
   tone,
   className,
   imageWidth = "w-[86%]",
+  imageTop = "top-[7%]",
   placeholderLabel,
 }: ProjectMediaProps) {
   return (
@@ -35,7 +38,8 @@ export function ProjectMedia({
           src={`${process.env.NEXT_PUBLIC_BASE_PATH}${image}`}
           alt=""
           className={cn(
-            "absolute top-[7%] left-1/2 -translate-x-1/2 rounded-[8px] shadow-[0_4px_16px_rgba(0,0,0,0.12)] transition-transform duration-500 group-hover:-translate-y-1",
+            "absolute left-1/2 -translate-x-1/2 rounded-[8px] shadow-[0_4px_16px_rgba(0,0,0,0.12)] transition-transform duration-500 group-hover:-translate-y-1",
+            imageTop,
             imageWidth,
           )}
         />

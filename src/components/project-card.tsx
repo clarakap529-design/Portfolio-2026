@@ -26,6 +26,7 @@ export function ProjectCard({ project, size = "feature" }: ProjectCardProps) {
           tone={project.tone}
           className={isFeature ? "aspect-[3/2] sm:aspect-[1120/451]" : "aspect-[3/2]"}
           imageWidth={isFeature ? "w-[86%] sm:w-[72%]" : "w-[86%]"}
+          imageTop={isFeature ? undefined : "top-[18%]"}
         />
       </Link>
 
