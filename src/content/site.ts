@@ -135,7 +135,7 @@ export const caseStudies: Project[] = [
     title: "Security 101",
     summary:
       "Workday security is powerful but hard to learn. I created Security 101 to teach internal teams how it works, from the core concepts up.",
-    tags: ["Security", "Systems"],
+    tags: ["Security", "Platform"],
     tone: "gray",
     image: "/work/project-4.png",
   },
