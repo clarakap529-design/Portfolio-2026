@@ -465,7 +465,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
       <section aria-labelledby="outcome" className="bg-stone py-6">
         <SectionTitle id="outcome">Outcomes</SectionTitle>
         <div className={`${container} flex flex-col gap-12 pb-16`}>
-          <div className="grid gap-8 font-sans text-base leading-[26.4px] text-muted-foreground md:grid-cols-2 md:gap-12">
+          <div className="flex max-w-[860px] flex-col gap-4 font-sans text-base leading-[26.4px] text-muted-foreground">
             <p>
               A year later, the work had outgrown the Reporting team. I raised the fragmentation to design org
               leadership, and it became an org priority. Workday now has two official charting libraries, each
