@@ -185,7 +185,7 @@ const deliverables = [
     file: "artifacts/style-guide.webp",
     alt: "Charting style guide in Figma: typography for bar, donut, funnel, and waterfall charts, plus hover and selected state styles for markers, legends, categories, and axis labels.",
     fullSize: true,
-    background: "#f2f1f6",
+    imageClassName: "object-contain scale-[1.12]",
   },
   {
     title: "Figma plugin",
@@ -413,8 +413,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                   width={1080}
                   height={641}
                   loading="lazy"
-                  className="aspect-[1080/641] w-full bg-white object-contain"
-                  style={"background" in item ? { backgroundColor: item.background } : undefined}
+                  className={cn(
+                    "aspect-[1080/641] w-full bg-white",
+                    "imageClassName" in item ? item.imageClassName : "object-contain",
+                  )}
                 />
               );
               return (
