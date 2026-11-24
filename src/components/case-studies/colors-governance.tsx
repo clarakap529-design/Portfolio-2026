@@ -190,8 +190,9 @@ const deliverables = [
   {
     title: "Figma plugin",
     body: "Generates on-palette charts, so designers stop building them by hand.",
-    file: "artifacts/figma-plugin-placeholder.svg",
-    alt: "Figma plugin that generates charts in the new palette",
+    file: "artifacts/figma-plugin-poster.jpg",
+    video: "artifacts/figma-plugin.mp4",
+    alt: "Screen recording of the Chart Plugin in Figma: picking a chart type, adjusting measures and axes, and creating an on-palette chart",
     fullSize: false,
   },
 ];
@@ -406,19 +407,29 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           </p>
           <ul className="flex flex-col gap-14">
             {deliverables.map((item) => {
-              const image = (
-                <img
-                  src={asset(item.file)}
-                  alt={item.alt}
-                  width={1080}
-                  height={641}
-                  loading="lazy"
-                  className={cn(
-                    "aspect-[1080/641] w-full bg-white",
-                    "imageClassName" in item ? item.imageClassName : "object-contain",
-                  )}
-                />
-              );
+              const media =
+                "video" in item && item.video ? (
+                  <LoopingVideo
+                    src={asset(item.video)}
+                    poster={asset(item.file)}
+                    label={item.alt}
+                    width={1200}
+                    height={746}
+                    className="aspect-[1080/641] h-auto w-full bg-white object-cover object-top"
+                  />
+                ) : (
+                  <img
+                    src={asset(item.file)}
+                    alt={item.alt}
+                    width={1080}
+                    height={641}
+                    loading="lazy"
+                    className={cn(
+                      "aspect-[1080/641] w-full bg-white",
+                      "imageClassName" in item ? item.imageClassName : "object-contain",
+                    )}
+                  />
+                );
               return (
                 <li
                   key={item.title}
@@ -433,10 +444,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                         aria-label={`Open the full-size ${item.title.toLowerCase()} in a new tab`}
                         className="block transition-opacity hover:opacity-85"
                       >
-                        {image}
+                        {media}
                       </a>
                     ) : (
-                      image
+                      media
                     )}
                   </div>
                   <div className="flex flex-col gap-2">
