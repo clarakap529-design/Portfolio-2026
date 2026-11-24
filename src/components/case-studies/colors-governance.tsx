@@ -185,7 +185,7 @@ const deliverables = [
     file: "artifacts/style-guide.webp",
     alt: "Charting style guide in Figma: typography for bar, donut, funnel, and waterfall charts, plus hover and selected state styles for markers, legends, categories, and axis labels.",
     fullSize: true,
-    imageClassName: "object-cover object-left-top origin-top-left [transform:translate(-2.7%,-11.1%)_scale(1.2)]",
+    imageClassName: "object-cover object-left-top origin-top-left [transform:translate(-2.5%,-6.5%)_scale(1.2)]",
   },
   {
     title: "Figma plugin",
