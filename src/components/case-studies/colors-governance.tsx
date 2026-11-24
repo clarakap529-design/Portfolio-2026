@@ -182,9 +182,10 @@ const deliverables = [
   {
     title: "Style guide",
     body: "One source of truth for chart specs, colors and interactions.",
-    file: "artifacts/style-guide-placeholder.svg",
-    alt: "Charting style guide in Figma",
-    fullSize: false,
+    file: "artifacts/style-guide.webp",
+    alt: "Charting style guide in Figma: typography for bar, donut, funnel, and waterfall charts, plus hover and selected state styles for markers, legends, categories, and axis labels.",
+    fullSize: true,
+    background: "#f2f1f6",
   },
   {
     title: "Figma plugin",
@@ -413,6 +414,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                   height={641}
                   loading="lazy"
                   className="aspect-[1080/641] w-full bg-white object-contain"
+                  style={"background" in item ? { backgroundColor: item.background } : undefined}
                 />
               );
               return (
