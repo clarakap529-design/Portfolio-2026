@@ -415,7 +415,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                     label={item.alt}
                     width={1200}
                     height={746}
-                    className="aspect-[1080/641] h-auto w-full bg-white object-cover object-top"
+                    className="aspect-[1080/641] h-auto w-full bg-[#e8f4fc] object-contain"
                   />
                 ) : (
                   <img
