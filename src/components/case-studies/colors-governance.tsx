@@ -467,11 +467,14 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         <div className={`${container} flex flex-col gap-12 pb-16`}>
           <div className="flex w-full flex-col gap-4 font-sans text-base leading-[26.4px] text-muted-foreground md:w-2/3">
             <p>
-              A year later, the work had outgrown the Reporting team. I raised the fragmentation to design org
-              leadership, and it became an org priority. Workday now has two official charting libraries, each
-              clearly owned and maintained, and acquisitions are encouraged to adopt them or migrate over.
+              After I raised the fragmentation issue to design leadership, it became an organizational priority. A
+              year later, Workday now has two official charting libraries, each clearly owned and maintained by
+              different teams, and acquisitions are encouraged to adopt them or migrate over.
             </p>
-            <p>The palette we built together became Workday’s accessible charting palette, used across both libraries.</p>
+            <p>
+              The new color palette has become Workday’s alternative accessible color palette option and has been
+              adopted across the entire product suite.
+            </p>
           </div>
           <dl className="grid gap-8 sm:grid-cols-3 sm:gap-6 lg:gap-10">
             {outcomeStats.map((stat) => (
