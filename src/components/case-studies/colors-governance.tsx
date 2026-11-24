@@ -465,17 +465,13 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
       <section aria-labelledby="outcome" className="bg-stone py-6">
         <SectionTitle id="outcome">Outcomes</SectionTitle>
         <div className={`${container} flex flex-col gap-12 pb-16`}>
-          <div className="grid gap-12 md:grid-cols-2">
-            <div className="flex flex-col gap-6">
-              <div className="flex max-w-[418px] flex-col gap-4 font-sans text-base leading-[26.4px] text-muted-foreground">
-                <p>
-                  A year later, the work had outgrown the Reporting team. I raised the fragmentation to design org
-                  leadership, and it became an org priority. Workday now has two official charting libraries, each
-                  clearly owned and maintained, and acquisitions are encouraged to adopt them or migrate over.
-                </p>
-                <p>The palette we built together became Workday’s accessible charting palette, used across both libraries.</p>
-              </div>
-            </div>
+          <div className="grid gap-8 font-sans text-base leading-[26.4px] text-muted-foreground md:grid-cols-2 md:gap-12">
+            <p>
+              A year later, the work had outgrown the Reporting team. I raised the fragmentation to design org
+              leadership, and it became an org priority. Workday now has two official charting libraries, each
+              clearly owned and maintained, and acquisitions are encouraged to adopt them or migrate over.
+            </p>
+            <p>The palette we built together became Workday’s accessible charting palette, used across both libraries.</p>
           </div>
           <dl className="grid gap-8 sm:grid-cols-3 sm:gap-6 lg:gap-10">
             {outcomeStats.map((stat) => (
