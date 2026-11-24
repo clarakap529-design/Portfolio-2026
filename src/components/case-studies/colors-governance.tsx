@@ -178,6 +178,7 @@ const deliverables = [
     file: "artifacts/decision-tree.png",
     alt: "Decision tree for choosing a charting library: start from where your data comes from, then the chart you need and the interactions you want, to reach a suggested library.",
     fullSize: true,
+    imageClassName: "object-contain scale-[0.88]",
   },
   {
     title: "Style guide",
