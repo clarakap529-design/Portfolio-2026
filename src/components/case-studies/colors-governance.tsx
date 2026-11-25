@@ -454,7 +454,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                   key={item.title}
                   className="grid items-center gap-6 md:grid-cols-[minmax(0,600px)_minmax(0,300px)] md:gap-12"
                 >
-                  <div className="overflow-hidden shadow-[0_2px_8px_rgba(31,38,46,0.08),0_1px_4px_rgba(31,38,46,0.12)]">
+                  <div className="overflow-hidden border border-[#c5c5c5]">
                     {item.fullSize ? (
                       <a
                         href={asset(item.file)}
