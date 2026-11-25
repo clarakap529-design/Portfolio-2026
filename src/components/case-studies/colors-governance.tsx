@@ -264,7 +264,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             </p>
             <ul className="my-[22px] list-disc pl-[21px]">
               <li>Charts were not natively keyboard accessible</li>
-              <li>Color palette was outdated &amp; failed accessibility contracts</li>
+              <li>Color palette was outdated and failed accessibility contrast</li>
               <li>Limited chart types, etc</li>
             </ul>
             <p>
