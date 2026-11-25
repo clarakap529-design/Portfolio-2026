@@ -221,7 +221,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 teams are now adopting the palette, and others are planning to migrate to the two official libraries.
               </p>
             </div>
-            <ProjectTags tags={["Charting", "Design Library", "Accessibility", "Governance"]} />
+            <ProjectTags tags={["Charting", "Design Library", "Accessibility"]} />
           </div>
           <dl className="flex shrink-0 flex-col gap-4 border-l border-chestnut pl-6 md:w-[277px]">
             {[

@@ -123,7 +123,7 @@ export const recentWork: Project[] = [
     slug: "colors-governance",
     title: "Charts & Standards",
     summary: placeholderSummary,
-    tags: ["Charting", "Design Library", "Governance"],
+    tags: ["Charting", "Design Library", "Accessibility"],
     tone: "stone",
     image: "/work/colors-governance.png",
   },
