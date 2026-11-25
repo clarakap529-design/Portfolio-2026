@@ -254,7 +254,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
       </section>
 
       <section aria-labelledby="context" className="flex flex-col gap-2 pt-4 pb-10">
-        <SectionTitle id="context">Discovering an issue/context</SectionTitle>
+        <SectionTitle id="context">Discovering the problem</SectionTitle>
         <div className={`${narrowContainer} flex flex-col items-center gap-10 md:flex-row md:gap-16`}>
           <div className="flex-1 font-sans text-sm leading-[22px] text-black">
             <p>
