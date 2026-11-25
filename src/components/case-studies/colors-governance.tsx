@@ -211,9 +211,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <div className="flex max-w-[800px] flex-1 flex-col gap-5">
             <div className="flex flex-col gap-[26px] font-sans text-lg leading-[26px] text-black/70 sm:text-xl">
               <p>
-                Workday&apos;s data visualizations grew organically across product lines with no central owner and an
-                outdated palette. I led the effort to align on one accessible palette and escalated the platform risk
-                to get buy-in from leadership to consolidate charting libraries.
+                Workday&apos;s charts grew across product lines on five or more libraries, with no central owner and a
+                palette that failed accessibility standards. I led the effort to agree on one accessible palette, now
+                being adopted by 9+ teams, and escalated the platform risk to leadership, who turned consolidation into
+                a project.
               </p>
             </div>
             <ProjectTags tags={["Charting", "Design Library", "Accessibility", "Governance"]} />
