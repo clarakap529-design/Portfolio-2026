@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="641" viewBox="0 0 1080 641" fill="none">
+  <rect width="1080" height="641" fill="#F2F5E6"/>
+  <text x="540" y="300" text-anchor="middle" fill="#6F7355" font-family="system-ui, sans-serif" font-size="28" font-weight="500">Accessible Color Palette</text>
+  <text x="540" y="340" text-anchor="middle" fill="#6F7355" font-family="system-ui, sans-serif" font-size="16" opacity="0.7">Image coming soon</text>
+  <g transform="translate(290 390)">
+    <rect x="0" y="0" width="72" height="48" rx="4" fill="#0D7377"/>
+    <rect x="88" y="0" width="72" height="48" rx="4" fill="#14919B"/>
+    <rect x="176" y="0" width="72" height="48" rx="4" fill="#2E86AB"/>
+    <rect x="264" y="0" width="72" height="48" rx="4" fill="#F18F01"/>
+    <rect x="352" y="0" width="72" height="48" rx="4" fill="#C73E1D"/>
+    <rect x="440" y="0" width="72" height="48" rx="4" fill="#5C4D7A"/>
+  </g>
+</svg>

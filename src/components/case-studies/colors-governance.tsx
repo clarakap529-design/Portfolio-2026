@@ -173,6 +173,13 @@ const outcomeStats = [
 
 const deliverables = [
   {
+    title: "Accessible Color Palette",
+    body: "A shared, WCAG-compliant palette that replaced the fragmented color sets across product lines.",
+    file: "artifacts/palette-placeholder.svg",
+    alt: "Placeholder for the accessible charting color palette",
+    fullSize: false,
+  },
+  {
     title: "Decision tree",
     body: "Which chart library to use, based on where the data comes from.",
     file: "artifacts/decision-tree.png",
