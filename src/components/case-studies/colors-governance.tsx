@@ -204,7 +204,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
       <section aria-labelledby="overview" className="bg-stone">
         <div className={container}>
           <h1 id="overview" className="font-serif text-[32px] leading-[1.5] font-normal text-black sm:text-[40px]">
-            Charts &amp; Governance
+            Charts &amp; Standards
           </h1>
         </div>
         <div className={`${container} flex flex-col gap-10 py-10 md:flex-row`}>
