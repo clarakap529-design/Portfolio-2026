@@ -211,12 +211,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <div className="flex max-w-[800px] flex-1 flex-col gap-5">
             <div className="flex flex-col gap-[26px] font-sans text-lg leading-[26px] text-black/70 sm:text-xl">
               <p>
-                Workday&apos;s data visualization had grown organically across product lines, leaving behind a
-                fragmented ecosystem of mismatched styles, conflicting interactions, and no central ownership.
-              </p>
-              <p>
-                As the sole designer on the Reporting team — one of the teams maintaining a charting library — I
-                recognized it early on this wasn&apos;t a design debt problem. It was a platform risk.
+                Workday&apos;s data visualizations grew organically across product lines with no central owner and an
+                outdated palette. I led the effort to align on one accessible palette and escalated the platform risk
+                to get buy-in from leadership to consolidate charting libraries.
               </p>
             </div>
             <ProjectTags tags={["Charting", "Design Library", "Accessibility", "Governance"]} />
