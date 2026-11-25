@@ -209,7 +209,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         </div>
         <div className={`${container} flex flex-col gap-10 py-10 md:flex-row`}>
           <div className="flex max-w-[800px] flex-1 flex-col gap-5">
-            <div className="flex flex-col gap-[26px] font-sans text-lg leading-[26px] text-black/70 sm:text-xl">
+            <div className="flex flex-col gap-[26px] font-sans text-base leading-[24px] text-black/70 sm:text-lg sm:leading-[26px]">
               <p>
                 For 20 years, Workday&apos;s charts grew across product lines with no owner or plan, and most palettes
                 failed accessibility standards. Working in Reporting, a team that maintained one of the charting
