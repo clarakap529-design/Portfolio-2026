@@ -233,7 +233,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 label: "Partners",
                 value: (
                   <>
-                    Reporting PM
+                    1 Reporting PM
                     <br />
                     11 peer designers
                   </>
