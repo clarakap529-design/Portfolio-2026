@@ -231,7 +231,16 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               { label: "Timeline", value: "Fall-Winter 2025" },
               { label: "Tools", value: "Figma, Lovable" },
               { label: "Role", value: "Sole designer in Reporting; led cross-team effort on own initiative" },
-              { label: "Partners", value: "Reporting PM, 11 peer designers" },
+              {
+                label: "Partners",
+                value: (
+                  <>
+                    Reporting PM
+                    <br />
+                    11 peer designers
+                  </>
+                ),
+              },
             ].map((item) => (
               <div key={item.label} className="flex flex-col gap-1">
                 <dt className="font-mono text-xs leading-4 font-medium tracking-[0.08em] text-chestnut uppercase">
