@@ -211,16 +211,14 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <div className="flex max-w-[800px] flex-1 flex-col gap-5">
             <div className="flex flex-col gap-[26px] font-sans text-lg leading-[26px] text-black/70 sm:text-xl">
               <p>
-                For 20 years, Workday&apos;s charts grew organically across product lines with no owner or plan, and
-                multiple palettes, most of which failed accessibility standards. While working in Reporting, a team that
-                maintained one of the charting libraries, I recognized this was more than design debt: it was a platform
-                maintenance risk.
+                For 20 years, Workday&apos;s charts grew across product lines with no owner or plan, and most palettes
+                failed accessibility standards. Working in Reporting, a team that maintained one of the charting
+                libraries, I recognized this was a platform maintenance risk, not just design debt.
               </p>
               <p>
                 I proposed a short-term plan to align on one accessible palette, timed to the brand refresh and Workday
-                Rising 2026. I also escalated the maintenance risk to design leadership, who agreed to prioritize library
-                unification as a Q3 initiative. 9+ teams are now adopting the accessible palette. Workday has two official
-                charting libraries, and product teams are planning to migrate to or adopt them.
+                Rising 2026, and escalated to design leadership, who prioritized library unification as a project. 9+
+                teams are now adopting the palette, and others are planning to migrate to the two official libraries.
               </p>
             </div>
             <ProjectTags tags={["Charting", "Design Library", "Accessibility", "Governance"]} />
