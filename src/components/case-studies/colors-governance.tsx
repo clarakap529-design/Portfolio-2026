@@ -395,24 +395,27 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               className="h-auto w-full"
             />
           </div>
-          <div className="relative mb-4 px-8 py-5">
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 1000 120"
-              preserveAspectRatio="none"
-              className="absolute inset-0 size-full fill-olive"
-            >
-              <path d={cardOutline} />
-            </svg>
-            <p className="relative font-sans text-sm leading-[30px] text-white">
-              We agreed that 4–5 colors was the sweet spot, but the first two were hard to pick. Each acquisition
-              preferred to start with its own brand color, and HCM customers wanted friendly colors while FIN
-              customers wanted “serious” ones. So we thought to lead with a neutral, followed by a complementary
-              color, then an accent.
-            </p>
-          </div>
         </div>
       </section>
+
+      <div className={`${container} py-6`}>
+        <div className="relative px-8 py-5">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 1000 120"
+            preserveAspectRatio="none"
+            className="absolute inset-0 size-full fill-olive"
+          >
+            <path d={cardOutline} />
+          </svg>
+          <p className="relative font-sans text-sm leading-[30px] text-white">
+            We agreed that 4–5 colors was the sweet spot, but the first two were hard to pick. Each acquisition
+            preferred to start with its own brand color, and HCM customers wanted friendly colors while FIN
+            customers wanted “serious” ones. So we thought to lead with a neutral, followed by a complementary
+            color, then an accent.
+          </p>
+        </div>
+      </div>
 
       <section aria-labelledby="delivered" className="flex flex-col gap-2 pt-4 pb-10">
         <SectionTitle id="delivered">What I delivered (to the design org)</SectionTitle>
