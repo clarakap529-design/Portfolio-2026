@@ -258,9 +258,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         <div className={`${narrowContainer} flex flex-col items-center gap-10 md:flex-row md:gap-16`}>
           <div className="flex-1 font-sans text-sm leading-[22px] text-black">
             <p>
-              I was redesigning Report Writer, a 20-year old custom report builder, when the next feature was
-              updating the chart configuration. Besides the clunky and ambiguous ui, I looked closely at Aurora,
-              the legacy charting library behind it, and found it <span className="underline">fell short.</span>
+              I was redesigning Report Writer, a 20-year-old custom report builder, when the next feature was
+              updating the chart configuration. Besides the clunky and ambiguous UI, I looked closely at Aurora,
+              the legacy charting library behind it, and found it fell short.
             </p>
             <ul className="my-[22px] list-disc pl-[21px]">
               <li>Charts were not natively keyboard accessible</li>
