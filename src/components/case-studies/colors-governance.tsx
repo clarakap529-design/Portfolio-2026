@@ -233,6 +233,8 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                     1 Reporting PM
                     <br />
                     11 peer designers
+                    <br />
+                    Accessibility Team
                   </>
                 ),
               },
