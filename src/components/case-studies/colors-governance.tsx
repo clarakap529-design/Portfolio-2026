@@ -225,9 +225,6 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           </div>
           <dl className="flex shrink-0 flex-col gap-4 border-l border-chestnut pl-6 md:w-[277px]">
             {[
-              { label: "Product", value: "Reporting, Charting Libraries" },
-              { label: "Timeline", value: "Fall-Winter 2025" },
-              { label: "Tools", value: "Figma, Lovable" },
               { label: "Role", value: "Sole designer in Reporting; led cross-team effort on own initiative" },
               {
                 label: "Partners",
@@ -239,6 +236,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                   </>
                 ),
               },
+              { label: "Product", value: "Reporting, Charting Libraries" },
+              { label: "Timeline", value: "Fall-Winter 2025" },
+              { label: "Tools", value: "Figma, Lovable" },
             ].map((item) => (
               <div key={item.label} className="flex flex-col gap-1">
                 <dt className="font-mono text-xs leading-4 font-medium tracking-[0.08em] text-chestnut uppercase">
