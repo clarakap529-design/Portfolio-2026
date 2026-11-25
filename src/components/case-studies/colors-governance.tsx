@@ -225,7 +225,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           </div>
           <dl className="flex shrink-0 flex-col gap-4 border-l border-chestnut pl-6 md:w-[277px]">
             {[
-              { label: "Role", value: "Sole designer in Reporting; led cross-team effort on own initiative" },
+              { label: "Role", value: "Sole designer in Reporting; self-initiated, cross-team effort." },
               {
                 label: "Partners",
                 value: (
