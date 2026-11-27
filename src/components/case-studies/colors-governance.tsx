@@ -282,8 +282,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             </p>
           </div>
           <Blob>
-            The loudest complaint was the color palette, which wasn’t accessible and had been a customer request
-            for years.
+            The loudest and oldest customer complaint was the inaccessible charting color palette.
           </Blob>
         </div>
       </section>
