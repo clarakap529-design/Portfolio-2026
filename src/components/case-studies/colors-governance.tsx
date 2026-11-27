@@ -297,8 +297,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <div className="flex flex-col gap-6">
             <p>
               I took what I’d found to my Reporting PM, and we started to dig into the{" "}
-              <em className="font-medium">why.</em> There are three different ways to access a chart from the
-              Aurora library.
+              <em className="font-medium">why.</em>
+            </p>
+            <p className="text-base font-bold">
+              1. Product teams can access a chart in the Workday Aurora library 3 different ways.
             </p>
             <div className="grid gap-x-8 gap-y-10 md:grid-cols-3">
               {auroraEntryPoints.map((shot) => (
