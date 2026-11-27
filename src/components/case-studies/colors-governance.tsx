@@ -276,7 +276,8 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             <ul className="my-[22px] list-disc pl-[21px]">
               <li>Charts were not natively keyboard accessible</li>
               <li>The color palette failed WCAG contrast</li>
-              <li>Chart types and interactions were limited compared with what product teams needed</li>
+              <li>Chart types were limited compared with what product teams needed</li>
+              <li>Interactions and drill-tos were too rigid and inflexible for any variations</li>
             </ul>
             <p>
               I wondered whether that was just our problem, so I audited charts across Workday’s products and
