@@ -300,7 +300,11 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               <em className="font-medium">why.</em>
             </p>
             <p className="text-base font-bold">
-              1. Product teams can access a chart in the Workday Aurora library 3 different ways.
+              1. Product teams can access the Aurora library 3 different ways
+            </p>
+            <p>
+              There was not standardized access or implementation guideline in using Workday&apos;s official
+              Aurora charting library
             </p>
             <div className="grid gap-x-8 gap-y-10 md:grid-cols-3">
               {auroraEntryPoints.map((shot) => (
