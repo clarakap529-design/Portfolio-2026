@@ -391,6 +391,24 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
 
       <section aria-labelledby="tools" className="bg-pale py-4">
         <div className={`${container} flex flex-col gap-3`}>
+          <h2 id="tools" className="font-serif text-2xl font-medium tracking-[0.04em] text-ink">
+            TOOLS
+          </h2>
+          <p className="max-w-[1072px] font-sans text-sm leading-[22px] text-black">
+            I built internal tools to take the guesswork out of choosing colors. They let us compare palettes side
+            by side on common chart types, simulate color blindness, and automate the charts we used to build by
+            hand in Figma.
+          </p>
+          <div className="mx-auto w-full max-w-[520px] py-6">
+            <LoopingVideo
+              src={asset("chart-preview.mp4")}
+              poster={asset("chart-preview-poster.jpg")}
+              label="Screen recording of the Lovable chart preview tool, adding measures to donut, column, and line charts and simulating color blindness on them"
+              width={1040}
+              height={956}
+              className="h-auto w-full"
+            />
+          </div>
           <div className="relative px-8 py-5">
             <svg
               aria-hidden="true"
@@ -407,23 +425,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               we thought to lead with a neutral, followed by a complementary color, then an accent.
             </p>
           </div>
-          <h2 id="tools" className="font-serif text-2xl font-medium tracking-[0.04em] text-ink">
-            TOOLS
-          </h2>
-          <p className="max-w-[1072px] font-sans text-sm leading-[22px] text-black">
-            I built internal tools to take the guesswork out of choosing colors. They let us compare palettes side
-            by side on common chart types, simulate color blindness, and automate the charts we used to build by
-            hand in Figma.
-          </p>
-          <div className="mx-auto flex w-full max-w-[520px] flex-col gap-14 py-6">
-            <LoopingVideo
-              src={asset("chart-preview.mp4")}
-              poster={asset("chart-preview-poster.jpg")}
-              label="Screen recording of the Lovable chart preview tool, adding measures to donut, column, and line charts and simulating color blindness on them"
-              width={1040}
-              height={956}
-              className="h-auto w-full"
-            />
+          <div className="mx-auto w-full max-w-[520px] py-6">
             <LoopingVideo
               src={asset("color-blind-simulator.mp4")}
               poster={asset("color-blind-simulator-poster.jpg")}
