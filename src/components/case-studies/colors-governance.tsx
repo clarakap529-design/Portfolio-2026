@@ -247,7 +247,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 ),
               },
               { label: "Product", value: "Reporting, Charting Libraries" },
-              { label: "Timeline", value: "Fall-Winter 2025" },
+              { label: "Timeline", value: "Summer-Winter 2025" },
               { label: "Tools", value: "Figma, Lovable" },
             ].map((item) => (
               <div key={item.label} className="flex flex-col gap-1">
