@@ -223,9 +223,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 libraries, I recognized this was a platform maintenance risk, not just design debt.
               </p>
               <p>
-                I proposed a short-term plan to align on one accessible palette (timed to the brand refresh and Workday
-                Rising 2026) and escalated to design leadership, who prioritized library unification as a project. 9+
-                teams are now adopting the palette, and others are planning to migrate to the two official libraries.
+                I proposed a short-term plan to align on one accessible palette, timed to the brand refresh and Workday
+                Rising 2026, and escalated to design leadership, who prioritized library unification as a project.
+                Workday products have adopted the palette, and acquisitions are planning to adopt it and migrate to the
+                two official libraries.
               </p>
             </div>
             <ProjectTags tags={["Charting", "Design Library", "Accessibility"]} />
