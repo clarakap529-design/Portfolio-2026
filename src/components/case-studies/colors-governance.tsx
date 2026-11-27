@@ -267,6 +267,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             <ul className="my-[22px] list-disc pl-[21px]">
               <li>Charts were not natively keyboard accessible</li>
               <li>The color palette failed WCAG contrast requirements</li>
+              <li>The color palette was never updated with the last 6 brand refreshes</li>
               <li>Chart types were too limited for what product teams needed</li>
               <li>Interactions and drill-tos were too rigid to support variations</li>
             </ul>
