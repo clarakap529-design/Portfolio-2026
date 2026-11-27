@@ -315,12 +315,17 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             </div>
           </div>
           <div className="flex flex-col gap-6">
-            <p className="text-base font-bold leading-[22px]">
-              2. Products that did not use report-backed charts or the Cards Framework could choose from any
-              charting library. In many cases, though, they didn’t want to{" "}
-              <em className="font-semibold">pay for a license or maintain a bespoke library,</em> which led to
-              decision paralysis or “waiting it out” until an easier solution came along.
-            </p>
+            <div className="flex flex-col gap-1">
+              <p className="text-base font-bold">
+                2. Products could choose from any charting library
+              </p>
+              <p>
+                Teams not using report-backed charts or the Cards Framework were free to point their APIs at
+                whatever library they owned. Many didn’t want to{" "}
+                <em className="font-semibold">pay for a license or maintain a bespoke library,</em> so they
+                stalled in decision paralysis or waited for an easier option to appear.
+              </p>
+            </div>
             <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:grid-cols-[repeat(2,calc((100%-64px)/3))] md:justify-center">
               {ownLibraries.map((shot) => (
                 <ScreenshotThumb key={shot.file} shot={shot} />
