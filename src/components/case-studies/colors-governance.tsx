@@ -338,7 +338,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                 3. Acquisitions brought their own charting libraries
               </p>
               <p>
-                Each came with entrenched libraries, unique brand colors, and interactions. Customers moving
+                Each came with entrenched libraries, unique brand colors, and interaction patterns. Customers moving
                 between products saw the same data styled and behaving differently, which made Workday feel
                 like a fragmented, disjointed experience.
               </p>
