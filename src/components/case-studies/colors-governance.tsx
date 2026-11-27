@@ -133,8 +133,8 @@ const influenceSteps = [
     icon: "head-brain-white.svg",
     label: "01 - Pragmatic Idea",
     body: [
-      "Creating a unified charting library was not on anyone’s roadmap this year, but I thought at the very least all the charts could look the same. I anticipated this would become a larger issue when our design team would be preparing for Rising.",
-      "Workday had a brand refresh underway, so I saw the opportunity to update the color palette under that initiative.",
+      "A unified charting library wasn’t on anyone’s roadmap, but I thought that, at the very least, all our charts could look the same. I also anticipated the problem growing when the design team started preparing for Rising.",
+      "Workday’s brand refresh was already underway, so I proposed updating the chart palette as part of it.",
     ],
   },
   {
