@@ -149,7 +149,7 @@ const influenceSteps = [
     icon: "accessibility-white.svg",
     label: "03 - Accessibility",
     body: [
-      "I brought in our accessibility team early to clarify what we needed to stay WCAG compliant versus what was nice to have. We also aligned on best practices for interactions, contrast and styling.",
+      "I brought in our accessibility team early to clarify what we needed to stay WCAG compliant versus what was nice to have. For charts, that meant at least a 3:1 contrast ratio for essential graphical elements under Success Criterion 1.4.11 (Non-text Contrast) at Level AA. We also aligned on best practices for interactions, contrast, and styling.",
     ],
   },
 ];
