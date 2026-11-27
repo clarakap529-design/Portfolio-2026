@@ -269,6 +269,10 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               While working on Report Writer, a 20-year-old custom report builder, I evaluated the usability of their
               chart configuration for a redesign.
             </p>
+            <p>
+              Besides the clunky and ambiguous UI, I looked closely at Aurora, the legacy charting library behind it,
+              and found it fell short.
+            </p>
             <ul className="my-[22px] list-disc pl-[21px]">
               <li>Charts were not natively keyboard accessible</li>
               <li>Color palette was outdated and failed accessibility contrast</li>
