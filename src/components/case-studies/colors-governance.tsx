@@ -395,7 +395,9 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             TOOLS
           </h2>
           <p className="max-w-[1072px] font-sans text-sm leading-[22px] text-black">
-            I needed to build tools that let us preview the colors across common chart types, simulate color blindness, and automate building out the charts we used to make by hand in Figma.
+            I needed to build tools that let us preview the colors across common chart types, simulate color
+            blindness, and automate building out the charts we used to make by hand in Figma. To make the options
+            visible, I built tools to compare palettes side by side on real charts.
           </p>
           <div className="mx-auto flex w-full max-w-[520px] flex-col gap-14 py-6">
             <LoopingVideo
