@@ -299,13 +299,15 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               I took what I’d found to my Reporting PM, and we started to dig into the{" "}
               <em className="font-medium">why.</em>
             </p>
-            <p className="text-base font-bold">
-              1. Product teams can access the Aurora library 3 different ways
-            </p>
-            <p>
-              There was not standardized access or implementation guideline in using Workday&apos;s official
-              Aurora charting library
-            </p>
+            <div className="flex flex-col gap-1">
+              <p className="text-base font-bold">
+                1. Product teams can access the Aurora library 3 different ways
+              </p>
+              <p>
+                There was not standardized access or implementation guideline in using Workday&apos;s official
+                Aurora charting library
+              </p>
+            </div>
             <div className="grid gap-x-8 gap-y-10 md:grid-cols-3">
               {auroraEntryPoints.map((shot) => (
                 <ScreenshotThumb key={shot.file} shot={shot} />
