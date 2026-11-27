@@ -321,7 +321,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               </p>
               <p>
                 Teams not using report-backed charts or the Cards Framework were free to point their APIs at
-                whatever library they owned. Many didn’t want to{" "}
+                whatever library they wanted. Many didn’t want to{" "}
                 <em className="font-semibold">pay for a license or maintain a bespoke library,</em> so they
                 stalled in decision paralysis or waited for an easier option to appear.
               </p>
