@@ -225,8 +225,8 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               <p>
                 I proposed a short-term plan to align on one accessible palette (timed to the brand refresh and Workday
                 Rising 2026) and escalated to design leadership, who prioritized library unification as a project.
-                Workday has adopted the palette, and acquisitions are planning to adopt it and migrate to an official
-                library.
+                Workday products have adopted the palette, and acquisitions are planning to adopt it and migrate to one
+                of the two official libraries.
               </p>
             </div>
             <ProjectTags tags={["Charting", "Design Library", "Accessibility"]} />
