@@ -317,7 +317,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
           <div className="flex flex-col gap-6">
             <div className="flex flex-col gap-1">
               <p className="text-base font-bold">
-                2. Products could choose from any charting library
+                2. Products with too many options stalled out in their decision
               </p>
               <p>
                 Teams not using report-backed charts or the Cards Framework were free to point their APIs at
