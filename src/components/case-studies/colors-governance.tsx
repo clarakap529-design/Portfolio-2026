@@ -150,7 +150,6 @@ const influenceSteps = [
     label: "03 - Accessibility",
     body: [
       "I brought in our accessibility team early to clarify what we needed to stay WCAG compliant versus what was nice to have. We also aligned on best practices for interactions, contrast and styling.",
-      "I kept them informed throughout, and the work stayed truly collaborative.",
     ],
   },
   {
