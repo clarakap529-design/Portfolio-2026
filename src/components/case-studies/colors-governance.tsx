@@ -266,7 +266,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
         <div className={`${narrowContainer} flex flex-col items-center gap-10 md:flex-row md:gap-16`}>
           <div className="flex-1 font-sans text-sm leading-[22px] text-black">
             <p>
-              While working on Report Writer, a 20-year-old custom report builder, I evaluated the usability of their
+              While working on Report Writer, a 20-year-old custom report builder, I evaluated the usability of its
               chart configuration for a redesign.
             </p>
             <p className="mt-[22px]">
@@ -275,8 +275,8 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             </p>
             <ul className="my-[22px] list-disc pl-[21px]">
               <li>Charts were not natively keyboard accessible</li>
-              <li>Color palette was outdated and failed accessibility contrast</li>
-              <li>Limited chart types, etc</li>
+              <li>The color palette failed WCAG contrast</li>
+              <li>Chart types and interactions were limited compared with what product teams needed</li>
             </ul>
             <p>
               I wondered whether that was just our problem, so I audited charts across Workday’s products and
