@@ -309,7 +309,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             </div>
           </div>
           <div className="flex flex-col gap-6">
-            <p className="leading-[22px]">
+            <p className="text-base font-bold leading-[22px]">
               2. Products that did not use report-backed charts or the Cards Framework could choose from any
               charting library. In many cases, though, they didn’t want to{" "}
               <em className="font-semibold">pay for a license or maintain a bespoke library,</em> which led to
