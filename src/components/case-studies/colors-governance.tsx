@@ -269,7 +269,7 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
               While working on Report Writer, a 20-year-old custom report builder, I evaluated the usability of their
               chart configuration for a redesign.
             </p>
-            <p>
+            <p className="mt-[22px]">
               Besides the clunky and ambiguous UI, I looked closely at Aurora, the legacy charting library behind it,
               and found it fell short.
             </p>
