@@ -333,11 +333,16 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
             </div>
           </div>
           <div className="flex flex-col gap-6">
-            <p className="leading-[22px]">
-              And acquisitions had their own entrenched charting libraries &amp; unique brand colors &amp;
-              interactions. Customers moving between products saw the same data styled and behaving
-              differently, which made Workday feel like a fragmented, disjointed experience.
-            </p>
+            <div className="flex flex-col gap-1">
+              <p className="text-base font-bold">
+                3. Acquisitions brought their own charting libraries
+              </p>
+              <p>
+                Each came with entrenched libraries, unique brand colors, and interactions. Customers moving
+                between products saw the same data styled and behaving differently, which made Workday feel
+                like a fragmented, disjointed experience.
+              </p>
+            </div>
             <div className="grid gap-x-8 gap-y-10 sm:grid-cols-2 md:grid-cols-3">
               {acquisitionLibraries.map((shot) => (
                 <ScreenshotThumb key={shot.file} shot={shot} />
