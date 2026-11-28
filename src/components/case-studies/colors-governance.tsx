@@ -171,20 +171,20 @@ const deliverables = [
     fullSize: true,
   },
   {
-    title: "Decision tree",
-    body: "Which chart library to use, based on where the data comes from.",
-    file: "artifacts/decision-tree.png",
-    alt: "Decision tree for choosing a charting library: start from where your data comes from, then the chart you need and the interactions you want, to reach a suggested library.",
-    fullSize: true,
-    imageClassName: "object-contain scale-[0.88]",
-  },
-  {
     title: "Style guide",
     body: "One source of truth for chart specs, colors and interactions.",
     file: "artifacts/style-guide.webp",
     alt: "Charting style guide in Figma: typography for bar, donut, funnel, and waterfall charts, plus hover and selected state styles for markers, legends, categories, and axis labels.",
     fullSize: true,
     imageClassName: "object-cover object-left-top origin-top-left [transform:translate(-3.1%,-7.9%)_scale(1.4)]",
+  },
+  {
+    title: "Decision tree",
+    body: "Which chart library to use, based on where the data comes from.",
+    file: "artifacts/decision-tree.png",
+    alt: "Decision tree for choosing a charting library: start from where your data comes from, then the chart you need and the interactions you want, to reach a suggested library.",
+    fullSize: true,
+    imageClassName: "object-contain scale-[0.88]",
   },
   {
     title: "Figma plugin",
