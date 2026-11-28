@@ -39,11 +39,13 @@ npm run preview  # serves out/ at http://localhost:4628
 
 ## Publishing on GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` builds and publishes the site every time `main`
-is pushed.
+The workflow in `.github/workflows/deploy.yml` builds and publishes the site only when you start
+it by hand, so pushing to `main` saves your work without putting it live.
 
 1. In the GitHub repo, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
-2. Push to `main`. The site appears at `https://<username>.github.io/<repo-name>/`.
+2. Go to **Actions → Deploy to GitHub Pages → Run workflow**. The site appears at
+   `https://<username>.github.io/<repo-name>/`. Repeat this step whenever you want to publish
+   the latest `main`.
 3. When you're ready to move your domain: in **Settings → Pages → Custom domain**, enter your
    domain, then update the DNS records in Cloudflare to point at GitHub Pages (remove the
    custom domain from the old site's repo first). The next deploy automatically switches from the

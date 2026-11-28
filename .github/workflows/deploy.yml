@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Publishes only when started by hand (Actions → Deploy to GitHub Pages → Run workflow),
+# so pushing to main does not put changes live.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
