@@ -1,6 +1,7 @@
 /* eslint-disable @next/next/no-img-element -- static export serves files from /public as-is */
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { ImageModal } from "@/components/image-modal";
 import { LoopingVideo } from "@/components/looping-video";
 import { ProjectTags } from "@/components/project-tags";
 import { SectionLabel } from "@/components/section-label";
@@ -476,17 +477,15 @@ export function ColorsGovernanceCaseStudy({ next }: { next: Project }) {
                   key={item.title}
                   className="grid items-center gap-6 md:grid-cols-[minmax(0,600px)_minmax(0,300px)] md:gap-12"
                 >
-                  <div className="overflow-hidden border border-[#c5c5c5]">
+                  <div className="overflow-hidden rounded-[12px] border border-[#c5c5c5]">
                     {item.fullSize ? (
-                      <a
-                        href={asset(item.file)}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={`Open the full-size ${item.title.toLowerCase()} in a new tab`}
-                        className="block transition-opacity hover:opacity-85"
+                      <ImageModal
+                        src={asset(item.file)}
+                        alt={item.alt}
+                        label={`Enlarge the ${item.title.toLowerCase()}`}
                       >
                         {media}
-                      </a>
+                      </ImageModal>
                     ) : (
                       media
                     )}
