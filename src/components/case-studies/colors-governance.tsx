@@ -166,9 +166,9 @@ const deliverables = [
   {
     title: "Accessible Color Palette",
     body: "A shared, WCAG-compliant palette that replaced the fragmented color sets across product lines.",
-    file: "artifacts/palette-placeholder.svg",
-    alt: "Placeholder for the accessible charting color palette",
-    fullSize: false,
+    file: "artifacts/accessible-palette.png",
+    alt: "Side-by-side comparison of the old Aurora color palette and the new accessible color palette, each shown on a bar chart, donut chart, funnel, and line chart. The new palette uses deeper, higher-contrast colors.",
+    fullSize: true,
   },
   {
     title: "Decision tree",
